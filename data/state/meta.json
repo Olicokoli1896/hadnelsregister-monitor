@@ -172,7 +172,8 @@
    "Thanstein",
    "Thanstein, Ortsteil Kulz",
    "Nabburg",
-   "Oberviechtach"
+   "Oberviechtach",
+   "Neunburg vorm Wald"
   ],
   "Ansbach": [
    "Rothenburg o. d. Tauber",
@@ -221,7 +222,8 @@
    "Laufach-Hain",
    "Goldbach",
    "Erlenbach a.Main",
-   "Erlenbach am Main"
+   "Erlenbach am Main",
+   "Bürgstadt/Main"
   ],
   "Augsburg": [
    "Höchstädt a. d. Donau",
@@ -501,7 +503,8 @@
    "Fürth/Odw.",
    "Roßdorf",
    "Erbach",
-   "Malchen"
+   "Malchen",
+   "Schaafheim"
   ],
   "Deggendorf": [
    "Geiersthal",
@@ -891,7 +894,8 @@
    "Cadenberge",
    "Wedemark",
    "Coppenbrügge",
-   "Springe"
+   "Springe",
+   "Garbsen"
   ],
   "Hildesheim": [
    "Peine",
@@ -1025,7 +1029,8 @@
    "Otterberg",
    "Weilerbach",
    "Göllheim",
-   "Kusel"
+   "Kusel",
+   "Winnweiler"
   ],
   "Kassel": [
    "Kassel",
@@ -1034,7 +1039,8 @@
    "Ahnatal",
    "Söhrewald",
    "Immenhausen",
-   "Bad Karlshafen"
+   "Bad Karlshafen",
+   "Wolfhagen"
   ],
   "Kempten (Allgäu)": [
    "Biessenhofen",
@@ -1180,7 +1186,8 @@
    "Leinsweiler",
    "Rülzheim",
    "Lingenfeld",
-   "Bad Bergzabern"
+   "Bad Bergzabern",
+   "Neuburg am Rhein"
   ],
   "Landshut": [
    "Mengkofen",
@@ -1214,7 +1221,8 @@
    "Taucha",
    "Delitzsch",
    "Grimma",
-   "Rackwitz"
+   "Rackwitz",
+   "Borna"
   ],
   "Lemgo": [
    "Detmold",
@@ -1313,7 +1321,8 @@
    "Ebstorf",
    "Barum",
    "Dannenberg",
-   "Lüchow"
+   "Lüchow",
+   "Adendorf"
   ],
   "Mainz": [
    "Mainz",
@@ -1531,7 +1540,10 @@
    "Inning a. Ammersee",
    "Dachau",
    "Maisach",
-   "Unterschleißheim"
+   "Unterschleißheim",
+   "Baierbrunn",
+   "Germering",
+   "Alling"
   ],
   "Münster": [
    "Münster",
@@ -2194,7 +2206,8 @@
    "Igersheim",
    "Uttenweiler",
    "Altshausen",
-   "Essingen"
+   "Essingen",
+   "Donzdorf"
   ],
   "Walsrode": [
    "Langwedel-Etelsen",
@@ -2326,7 +2339,8 @@
    "6dd8a0e1bb1b69a3",
    "073c4fb5231870f4",
    "e789ce70750f611e",
-   "df24ca206bb7ab09"
+   "df24ca206bb7ab09",
+   "1bc9cbfd5d653377"
   ],
   "goettingen": [
    "0bf76773aebb8f5f",
@@ -2337,14 +2351,16 @@
    "e789ce70750f611e",
    "df24ca206bb7ab09",
    "42b57e07df95985f",
-   "8fe9a4307bcc67a0"
+   "8fe9a4307bcc67a0",
+   "1bc9cbfd5d653377"
   ],
   "halberstadt": [
    "6fb959b21cf4e640",
    "fa3e3583e6d7bbde",
    "073c4fb5231870f4",
    "e789ce70750f611e",
-   "df24ca206bb7ab09"
+   "df24ca206bb7ab09",
+   "1bc9cbfd5d653377"
   ],
   "hannover": [
    "292874925cac50d3",
@@ -2354,7 +2370,8 @@
    "e789ce70750f611e",
    "df24ca206bb7ab09",
    "3a702a048ea24089",
-   "8fe9a4307bcc67a0"
+   "8fe9a4307bcc67a0",
+   "150dec847f319d70"
   ],
   "wolfsburg": [
    "6dd8a0e1bb1b69a3",
@@ -2670,7 +2687,13 @@
   "Lübeck|Gebäudetechnik*|||",
   "Lübeck|Klima* Photovoltaik* Solar* Installation* Energietechnik*|||",
   "Neuruppin|Elektro* Sanitär* Heizung* Haustechnik* Gebäudetechnik*|||",
-  "Neuruppin|Klima* Photovoltaik* Solar* Installation* Energietechnik*|||"
+  "Neuruppin|Klima* Photovoltaik* Solar* Installation* Energietechnik*|||",
+  "Kassel|Elektro*|||",
+  "Kassel|Sanitär*|||",
+  "Kassel|Heizung*|||",
+  "Kassel|Haustechnik*|||",
+  "Kassel|Gebäudetechnik*|||",
+  "Kassel|Klima* Photovoltaik* Solar* Installation* Energietechnik*|||"
  ],
- "suche_position": 6
+ "suche_position": 18
 }

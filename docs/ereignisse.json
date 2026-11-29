@@ -1,5 +1,53 @@
 [
  {
+  "aktenzeichen": "59 IN 34/24",
+  "branchen": [
+   "SHK"
+  ],
+  "datum": "2026-11-27",
+  "entfernung_km": 49.0,
+  "erfasst_am": "2026-11-29T04:26:13",
+  "firma": "Heide Gebäudetechnik GmbH & Co. KG",
+  "gericht": "Stendal",
+  "id": "1bc9cbfd5d653377",
+  "insolvenzgericht": "Halle (Saale)",
+  "link": "https://neu.insolvenzbekanntmachungen.de/ap/suche.jsf",
+  "ort": "Berga",
+  "quelle": "Insolvenzbekanntmachung",
+  "regionen": [
+   "braunschweig",
+   "goettingen",
+   "halberstadt"
+  ],
+  "register": "HRA 5698",
+  "text": "Aktenzeichen 59 IN 34/24, Insolvenzgericht Halle (Saale)",
+  "titel": "Insolvenzbekanntmachung",
+  "typ": "insolvenz_entscheidung"
+ },
+ {
+  "aktenzeichen": "43 IN 716/26",
+  "branchen": [
+   "Elektro"
+  ],
+  "datum": "2026-11-27",
+  "entfernung_km": 80.7,
+  "erfasst_am": "2026-11-29T04:18:03",
+  "firma": "Leifeld Elektrotechnik GmbH",
+  "gericht": "Bad Oeynhausen",
+  "id": "150dec847f319d70",
+  "insolvenzgericht": "Bielefeld",
+  "link": "https://neu.insolvenzbekanntmachungen.de/ap/suche.jsf",
+  "ort": "Bünde",
+  "quelle": "Insolvenzbekanntmachung",
+  "regionen": [
+   "hannover"
+  ],
+  "register": "HRB 10889",
+  "text": "Aktenzeichen 43 IN 716/26, Insolvenzgericht Bielefeld",
+  "titel": "Insolvenzbekanntmachung",
+  "typ": "insolvenz_abweisung"
+ },
+ {
   "anschrift_ort": "Schloß Holte-Stukenbrock",
   "anzahl_eintragungen": "6",
   "branchen": [

@@ -173,7 +173,8 @@
    "Thanstein, Ortsteil Kulz",
    "Nabburg",
    "Oberviechtach",
-   "Neunburg vorm Wald"
+   "Neunburg vorm Wald",
+   "Sulzbach-Rosenberg"
   ],
   "Ansbach": [
    "Rothenburg o. d. Tauber",
@@ -192,7 +193,8 @@
    "Rothenburg",
    "Gunzenhausen",
    "Neuendettelsau",
-   "Schnelldorf, Ortsteil Unterampfrach"
+   "Schnelldorf, Ortsteil Unterampfrach",
+   "Treuchtlingen"
   ],
   "Arnsberg": [
    "Bestwig",
@@ -273,7 +275,8 @@
    "Weener",
    "Wiesmoor.",
    "Esens",
-   "Hesel"
+   "Hesel",
+   "Rhauderfehn-Burlage"
   ],
   "Bad Hersfeld": [
    "Bad Hersfeld",
@@ -420,7 +423,8 @@
    "Breitenbrunn/Erzgeb.",
    "Mittweida",
    "Weißenborn/Erzgeb.",
-   "Zwickau"
+   "Zwickau",
+   "Wilkau-Haßlau"
   ],
   "Coburg": [
    "Bad Staffelstein",
@@ -437,7 +441,8 @@
    "Steinbach am Wald, OT Windheim",
    "Redwitz an der Rodach",
    "Küps",
-   "Sonnefeld"
+   "Sonnefeld",
+   "Lichtenfels"
   ],
   "Coesfeld": [
    "Ahaus",
@@ -452,7 +457,8 @@
    "Legden",
    "Coesfeld",
    "Gronau",
-   "Rhede"
+   "Rhede",
+   "Gescher"
   ],
   "Cottbus": [
    "Schönefeld",
@@ -591,7 +597,8 @@
    "Hilden",
    "Langenfeld",
    "Düsseldorf.",
-   "Monheim"
+   "Monheim",
+   "Langenfeld/Rheinland"
   ],
   "Eschwege": [
    "Hessisch Lichtenau / Reichenbach",
@@ -743,7 +750,9 @@
    "Elzach",
    "Markdorf",
    "Titisee-Neustadt",
-   "Durbach"
+   "Durbach",
+   "Vogtsburg im Kaiserstuhl",
+   "Seelbach"
   ],
   "Friedberg": [
    "Friedberg (Hessen)",
@@ -853,7 +862,8 @@
    "Hagen",
    "Schwerte",
    "Herdecke",
-   "Schwelm"
+   "Schwelm",
+   "Gevelsberg"
   ],
   "Hamburg": [
    "Hamburg"
@@ -931,7 +941,8 @@
    "Helmbrechts",
    "Hof",
    "Münchberg",
-   "Naila"
+   "Naila",
+   "Gattendorf"
   ],
   "Ingolstadt": [
    "Hettenshausen",
@@ -948,7 +959,8 @@
    "Karlskron",
    "Schrobenhausen",
    "Jetzendorf",
-   "Großmehring"
+   "Großmehring",
+   "Kösching"
   ],
   "Iserlohn": [
    "Herscheid",
@@ -1132,7 +1144,8 @@
    "Oberwesel",
    "Miehlen",
    "Glees",
-   "Polch"
+   "Polch",
+   "Boppard"
   ],
   "Korbach": [
    "Bad Arolsen",
@@ -1337,7 +1350,8 @@
    "Wendelsheim",
    "Osthofen",
    "Alzey",
-   "Sprendlingen"
+   "Sprendlingen",
+   "Wackernheim"
   ],
   "Mannheim": [
    "Mannheim",
@@ -1580,7 +1594,9 @@
    "Prenzlau",
    "Gemeinde Fehrbellin OT Manker",
    "Mühlenbeck",
-   "Angermünde"
+   "Angermünde",
+   "Kremmen",
+   "Sonnenberg OT Baumgarten"
   ],
   "Neuss": [
    "41352 Korschenbroich",
@@ -1618,7 +1634,8 @@
    "Schnaittach",
    "Reichenschwand",
    "Lauf a. d. Pegnitz",
-   "Rednitzhembach"
+   "Rednitzhembach",
+   "Leinburg"
   ],
   "Offenbach am Main": [
    "Dietzenbach",
@@ -1711,7 +1728,9 @@
    "Meppen",
    "Hasbergen",
    "Haren",
-   "Bissendorf"
+   "Bissendorf",
+   "Salzbergen",
+   "Neuenkirchen"
   ],
   "Paderborn": [
    "Lippstadt",
@@ -1735,7 +1754,8 @@
    "Pocking",
    "Aldersbach",
    "Ringelai",
-   "Windorf"
+   "Windorf",
+   "Hutthurm"
   ],
   "Pinneberg": [
    "Elmshorn",
@@ -1919,7 +1939,8 @@
    "Hörstel",
    "Emsdetten",
    "Lotte",
-   "Altenberge"
+   "Altenberge",
+   "Greven"
   ],
   "Stendal": [
    "Lutherstadt Eisleben",
@@ -2096,7 +2117,10 @@
    "Deizisau",
    "Oberboihingen",
    "Steinenbronn",
-   "Altensteig"
+   "Altensteig",
+   "Nufringen",
+   "Plüderhausen",
+   "Haiterbach"
   ],
   "Tostedt": [
    "Neu Wulmstorf",
@@ -2340,7 +2364,8 @@
    "073c4fb5231870f4",
    "e789ce70750f611e",
    "df24ca206bb7ab09",
-   "1bc9cbfd5d653377"
+   "1bc9cbfd5d653377",
+   "28382ed35f434fe2"
   ],
   "goettingen": [
    "0bf76773aebb8f5f",
@@ -2371,7 +2396,8 @@
    "df24ca206bb7ab09",
    "3a702a048ea24089",
    "8fe9a4307bcc67a0",
-   "150dec847f319d70"
+   "150dec847f319d70",
+   "28382ed35f434fe2"
   ],
   "wolfsburg": [
    "6dd8a0e1bb1b69a3",
@@ -2693,7 +2719,9 @@
   "Kassel|Heizung*|||",
   "Kassel|Haustechnik*|||",
   "Kassel|Gebäudetechnik*|||",
-  "Kassel|Klima* Photovoltaik* Solar* Installation* Energietechnik*|||"
+  "Kassel|Klima* Photovoltaik* Solar* Installation* Energietechnik*|||",
+  "Coburg|Elektro* Sanitär* Heizung* Haustechnik* Gebäudetechnik*|||",
+  "Coburg|Klima* Photovoltaik* Solar* Installation* Energietechnik*|||"
  ],
- "suche_position": 18
+ "suche_position": 12
 }

@@ -282,7 +282,8 @@
    "Bad Hersfeld",
    "Kirchheim",
    "Bebra",
-   "Rotenburg a. d. Fulda"
+   "Rotenburg a. d. Fulda",
+   "Neuenstein"
   ],
   "Bad Homburg v.d.H.": [
    "Grävenwiesbach",
@@ -424,7 +425,9 @@
    "Mittweida",
    "Weißenborn/Erzgeb.",
    "Zwickau",
-   "Wilkau-Haßlau"
+   "Wilkau-Haßlau",
+   "Königshain-Wiederau",
+   "Auerbach/Vogtl."
   ],
   "Coburg": [
    "Bad Staffelstein",
@@ -510,7 +513,8 @@
    "Roßdorf",
    "Erbach",
    "Malchen",
-   "Schaafheim"
+   "Schaafheim",
+   "Riedstadt"
   ],
   "Deggendorf": [
    "Geiersthal",
@@ -524,7 +528,8 @@
    "Winzer",
    "Hengersberg",
    "Metten",
-   "Regen"
+   "Regen",
+   "Bodenmais"
   ],
   "Dortmund": [
    "Selm",
@@ -641,7 +646,8 @@
    "Niebüll",
    "Fahrdorf",
    "Wyk auf Föhr",
-   "Dagebüll"
+   "Dagebüll",
+   "Leck"
   ],
   "Frankfurt (Oder)": [
    "Fürstenwalde/Spree",
@@ -676,7 +682,9 @@
    "Brieskow-Finkenheerd",
    "Panketal",
    "Müllrose",
-   "Küstriner Vorland"
+   "Küstriner Vorland",
+   "Steinhöfel",
+   "Eberswalde"
   ],
   "Frankfurt am Main": [
    "Frankfurt am Main",
@@ -693,7 +701,8 @@
    "Hofheim am Taunus",
    "Frankfurt",
    "Schlüchtern",
-   "Hochheim am Main"
+   "Hochheim am Main",
+   "Eschborn und Bonn"
   ],
   "Freiburg": [
    "Rheinau",
@@ -752,7 +761,10 @@
    "Titisee-Neustadt",
    "Durbach",
    "Vogtsburg im Kaiserstuhl",
-   "Seelbach"
+   "Seelbach",
+   "Gaienhofen",
+   "Gundelfingen",
+   "Villingen-Schwenningen"
   ],
   "Friedberg": [
    "Friedberg (Hessen)",
@@ -766,7 +778,8 @@
    "Kefenrod",
    "Limeshain",
    "Nidda",
-   "Friedberg/Hessen"
+   "Friedberg/Hessen",
+   "Gedern"
   ],
   "Fritzlar": [
    "Jesberg",
@@ -785,7 +798,8 @@
    "Fulda",
    "Petersberg",
    "Hofbieber",
-   "Neuhof"
+   "Neuhof",
+   "Künzell"
   ],
   "Fürth": [
    "Fürth",
@@ -873,7 +887,8 @@
    "Bergkamen",
    "Kamen",
    "Hamm",
-   "Holzwickede"
+   "Holzwickede",
+   "Bönen"
   ],
   "Hanau": [
    "Niederdorfelden",
@@ -887,7 +902,8 @@
    "Schlüchtern",
    "Bad Orb",
    "Biebergemünd",
-   "Hammersbach"
+   "Hammersbach",
+   "Erlensee"
   ],
   "Hannover": [
    "Hessisch Oldendorf",
@@ -933,7 +949,10 @@
    "Rötgesbüttel",
    "Fürstenberg",
    "Bad Salzdetfurth",
-   "Derental"
+   "Derental",
+   "Ummern",
+   "Lengede",
+   "Sibbesse"
   ],
   "Hof": [
    "Oberkotzau",
@@ -960,7 +979,9 @@
    "Schrobenhausen",
    "Jetzendorf",
    "Großmehring",
-   "Kösching"
+   "Kösching",
+   "Singenbach",
+   "Waidhofen"
   ],
   "Iserlohn": [
    "Herscheid",
@@ -1029,7 +1050,10 @@
    "Am Ettersberg",
    "Niederorschel",
    "Pößneck",
-   "Nobitz"
+   "Nobitz",
+   "Walschleben",
+   "Waltershausen",
+   "Rastenberg"
   ],
   "Kaiserslautern": [
    "Kaiserslautern",
@@ -1072,7 +1096,9 @@
    "Pfronten",
    "Kempten",
    "Hindelang",
-   "Durach"
+   "Durach",
+   "Rückholz",
+   "Kaufbeuren-Neugablonz"
   ],
   "Kiel": [
    "Bad Bramstedt",
@@ -1094,7 +1120,8 @@
    "Breiholz",
    "Altenholz",
    "Seedorf",
-   "Sülfeld"
+   "Sülfeld",
+   "Preetz"
   ],
   "Kleve": [
    "Bedburg-Hau",
@@ -1183,7 +1210,8 @@
    "Engelskirchen",
    "Gummersbach",
    "Rösrath",
-   "Elsdorf"
+   "Elsdorf",
+   "Wermelskirchen"
   ],
   "Königstein": [
    "Kronberg im Taunus",
@@ -1277,7 +1305,10 @@
    "Dannstadt-Schauernheim",
    "Ludwigshafen-Maudach",
    "Altrip",
-   "Birkenheide"
+   "Birkenheide",
+   "Lachen-Speyerdorf",
+   "Neustadt an der Weinstrasse",
+   "Römerberg"
   ],
   "Lübeck": [
    "Lübeck",
@@ -1311,7 +1342,9 @@
    "Stapelfeld",
    "Aumühle",
    "Meddewade",
-   "Lauenburg"
+   "Lauenburg",
+   "Schwarzenbek",
+   "Brunstorf"
   ],
   "Lüneburg": [
    "Garstedt",
@@ -1421,7 +1454,8 @@
    "Bad Endbach",
    "Burgwald-Bottendorf",
    "Burgwald",
-   "Neustadt (Hessen)"
+   "Neustadt (Hessen)",
+   "Kirchhain"
   ],
   "Memmingen": [
    "Memmingen",
@@ -1456,7 +1490,8 @@
    "Vettelschoß",
    "Kirchen",
    "Niederelbert",
-   "Hattert"
+   "Hattert",
+   "Neuwied"
   ],
   "Mönchengladbach": [
    "Viersen",
@@ -1557,7 +1592,10 @@
    "Unterschleißheim",
    "Baierbrunn",
    "Germering",
-   "Alling"
+   "Alling",
+   "Eching",
+   "Hallbergmoos",
+   "Hohenbrunn-Riemerling"
   ],
   "Münster": [
    "Münster",
@@ -1635,7 +1673,9 @@
    "Reichenschwand",
    "Lauf a. d. Pegnitz",
    "Rednitzhembach",
-   "Leinburg"
+   "Leinburg",
+   "Thalmässing",
+   "Parsberg"
   ],
   "Offenbach am Main": [
    "Dietzenbach",
@@ -1689,7 +1729,8 @@
    "Oythe",
    "Lastrup",
    "Ganderkesee",
-   "Westerstede"
+   "Westerstede",
+   "Damme"
   ],
   "Osnabrück": [
    "Melle",
@@ -1730,7 +1771,8 @@
    "Haren",
    "Bissendorf",
    "Salzbergen",
-   "Neuenkirchen"
+   "Neuenkirchen",
+   "Sögel"
   ],
   "Paderborn": [
    "Lippstadt",
@@ -1770,7 +1812,9 @@
    "Tornesch",
    "Hohenlockstedt",
    "Hohenfelde",
-   "Ellerbek"
+   "Ellerbek",
+   "Tornesch/Ahrenlohe",
+   "Glückstadt"
   ],
   "Potsdam": [
    "Potsdam",
@@ -1800,7 +1844,8 @@
    "Mühlenberge",
    "Jüterbog",
    "Mahlow",
-   "Schönwalde-Glien"
+   "Schönwalde-Glien",
+   "Beelitz"
   ],
   "Recklinghausen": [
    "Herten",
@@ -1873,7 +1918,8 @@
    "Eppelborn",
    "St Ingbert",
    "Sulzbach/Saar",
-   "Bous"
+   "Bous",
+   "Ensdorf"
   ],
   "Schweinfurt": [
    "Kolitzheim",
@@ -1920,7 +1966,8 @@
    "Burbach",
    "Neunkirchen",
    "Drolshagen",
-   "Bad Berleburg"
+   "Bad Berleburg",
+   "Wilnsdorf"
   ],
   "Stadthagen": [
    "Niedernwöhren",
@@ -1978,7 +2025,8 @@
    "Querfurt",
    "Stendal",
    "Biederitz",
-   "Naumburg (Saale)"
+   "Naumburg (Saale)",
+   "Osternienburger Land"
   ],
   "Stralsund": [
    "Saal",
@@ -2120,7 +2168,9 @@
    "Altensteig",
    "Nufringen",
    "Plüderhausen",
-   "Haiterbach"
+   "Haiterbach",
+   "Unterreichenbach",
+   "Bad Liebenzell"
   ],
   "Tostedt": [
    "Neu Wulmstorf",
@@ -2231,7 +2281,8 @@
    "Uttenweiler",
    "Altshausen",
    "Essingen",
-   "Donzdorf"
+   "Donzdorf",
+   "Blaubeuren"
   ],
   "Walsrode": [
    "Langwedel-Etelsen",
@@ -2262,7 +2313,8 @@
    "Verden",
    "Hoya",
    "Schwarmstedt",
-   "Lilienthal"
+   "Lilienthal",
+   "Asendorf"
   ],
   "Weiden i. d. OPf.": [
    "Oberbibrach",
@@ -2271,7 +2323,8 @@
    "Weiden in der Oberpfalz",
    "Kemnath",
    "Altenstadt a.d.Waldnaab",
-   "Fuchsmühl"
+   "Fuchsmühl",
+   "Moosbach"
   ],
   "Wetzlar": [
    "Wetzlar-Hermannstein",
@@ -2334,7 +2387,9 @@
    "Mettmann",
    "Remscheid",
    "Wülfrath",
-   "Erkrath"
+   "Erkrath",
+   "Heiligenhaus",
+   "Bochum"
   ],
   "Würzburg": [
    "Marktheidenfeld",
@@ -2365,7 +2420,8 @@
    "e789ce70750f611e",
    "df24ca206bb7ab09",
    "1bc9cbfd5d653377",
-   "28382ed35f434fe2"
+   "28382ed35f434fe2",
+   "7e8472ba52d2d860"
   ],
   "goettingen": [
    "0bf76773aebb8f5f",
@@ -2377,7 +2433,9 @@
    "df24ca206bb7ab09",
    "42b57e07df95985f",
    "8fe9a4307bcc67a0",
-   "1bc9cbfd5d653377"
+   "1bc9cbfd5d653377",
+   "6888038fc2039d39",
+   "7e8472ba52d2d860"
   ],
   "halberstadt": [
    "6fb959b21cf4e640",
@@ -2385,7 +2443,8 @@
    "073c4fb5231870f4",
    "e789ce70750f611e",
    "df24ca206bb7ab09",
-   "1bc9cbfd5d653377"
+   "1bc9cbfd5d653377",
+   "7e8472ba52d2d860"
   ],
   "hannover": [
    "292874925cac50d3",
@@ -2397,7 +2456,9 @@
    "3a702a048ea24089",
    "8fe9a4307bcc67a0",
    "150dec847f319d70",
-   "28382ed35f434fe2"
+   "28382ed35f434fe2",
+   "6888038fc2039d39",
+   "7e8472ba52d2d860"
   ],
   "wolfsburg": [
    "6dd8a0e1bb1b69a3",
@@ -2723,5 +2784,5 @@
   "Coburg|Elektro* Sanitär* Heizung* Haustechnik* Gebäudetechnik*|||",
   "Coburg|Klima* Photovoltaik* Solar* Installation* Energietechnik*|||"
  ],
- "suche_position": 12
+ "suche_position": 26
 }

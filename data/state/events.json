@@ -427,6 +427,39 @@
   "typ": "umwandlung",
   "unterart": ""
  },
+ "6888038fc2039d39": {
+  "anschrift_ort": "Hövelhof",
+  "anzahl_eintragungen": "1",
+  "branchen": [
+   "Elektro"
+  ],
+  "datum": "2026-12-01",
+  "entfernung_km": 94.2,
+  "erfasst_am": "2026-12-03T07:02:36",
+  "firma": "Elektro Penkow GmbH",
+  "gegenstand": "Die Installation und der Vertrieb von Elektroanlagen sowie alle damit im Zusammenhang stehenden Tätigkeiten.",
+  "gericht": "Paderborn",
+  "historie": [],
+  "id": "6888038fc2039d39",
+  "kapital": "25.000,00 EUR",
+  "land": "Nordrhein-Westfalen",
+  "letzte_eintragung": "2026-12-01",
+  "link": "https://www.handelsregister.de/rp_web/erweitertesuche/welcome.xhtml",
+  "ort": "Hövelhof",
+  "plz": "33161",
+  "quelle": "Unternehmenssuche",
+  "regionen": [
+   "hannover",
+   "goettingen"
+  ],
+  "register": "HRB 18906",
+  "satzungsdatum": "2026-09-01",
+  "status": "aktuell",
+  "strasse": "Zur Post 23",
+  "text": "",
+  "titel": "Neugründung",
+  "typ": "neugruendung"
+ },
  "6dd8a0e1bb1b69a3": {
   "aktenzeichen": "910 IN 794/16 - 9 -",
   "branchen": [
@@ -501,6 +534,32 @@
   "titel": "Registerbekanntmachung nach dem Umwandlungsgesetz",
   "typ": "umwandlung",
   "unterart": "Verschmelzung"
+ },
+ "7e8472ba52d2d860": {
+  "aktenzeichen": "74 IN 44/23 GOE",
+  "branchen": [
+   "SHK"
+  ],
+  "datum": "2026-12-01",
+  "entfernung_km": 0.0,
+  "erfasst_am": "2026-12-03T05:37:08",
+  "firma": "Blume Sanitär GmbH",
+  "gericht": "Göttingen",
+  "id": "7e8472ba52d2d860",
+  "insolvenzgericht": "Göttingen",
+  "link": "https://neu.insolvenzbekanntmachungen.de/ap/suche.jsf",
+  "ort": "Göttingen",
+  "quelle": "Insolvenzbekanntmachung",
+  "regionen": [
+   "hannover",
+   "braunschweig",
+   "goettingen",
+   "halberstadt"
+  ],
+  "register": "HRB 204681",
+  "text": "Aktenzeichen 74 IN 44/23 GOE, Insolvenzgericht Göttingen",
+  "titel": "Insolvenzbekanntmachung",
+  "typ": "insolvenz_sonstige"
  },
  "8fe9a4307bcc67a0": {
   "anschrift_ort": "Schloß Holte-Stukenbrock",

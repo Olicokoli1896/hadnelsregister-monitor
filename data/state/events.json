@@ -599,6 +599,32 @@
   "titel": "Neu im Register (Bereich)",
   "typ": "neueintragung"
  },
+ "93cfa77f49bf45ac": {
+  "aktenzeichen": "902 IN 594/26 - 8 -",
+  "branchen": [
+   "SHK"
+  ],
+  "datum": "2026-12-04",
+  "entfernung_km": 0.0,
+  "erfasst_am": "2026-12-05T04:29:43",
+  "firma": "Sanitär-Service Siegbert Smolin GmbH",
+  "gericht": "Hannover",
+  "id": "93cfa77f49bf45ac",
+  "insolvenzgericht": "Hannover",
+  "link": "https://neu.insolvenzbekanntmachungen.de/ap/suche.jsf",
+  "ort": "Hannover",
+  "quelle": "Insolvenzbekanntmachung",
+  "regionen": [
+   "hannover",
+   "braunschweig",
+   "goettingen",
+   "wolfsburg"
+  ],
+  "register": "HRB 544",
+  "text": "Aktenzeichen 902 IN 594/26 - 8 -, Insolvenzgericht Hannover",
+  "titel": "Insolvenzbekanntmachung",
+  "typ": "insolvenz_eroeffnung"
+ },
  "93f290e6bd23f912": {
   "aktenzeichen": "10 IN 163/24",
   "branchen": [
@@ -621,6 +647,31 @@
   "text": "Aktenzeichen 10 IN 163/24, Insolvenzgericht Detmold",
   "titel": "Insolvenzbekanntmachung",
   "typ": "insolvenz_entscheidung"
+ },
+ "9863c00f1dab7e72": {
+  "branchen": [
+   "SHK"
+  ],
+  "datum": "2026-12-03",
+  "eintragungsdatum": "",
+  "entfernung_km": 97.2,
+  "erfasst_am": "2026-12-05T04:16:56",
+  "firma": "MTL Haustechnik GmbH",
+  "gericht": "Jena",
+  "id": "9863c00f1dab7e72",
+  "land": "Thüringen",
+  "link": "https://www.handelsregister.de/rp_web/bekanntmachungen/welcome.xhtml",
+  "ort": "Schmalkalden",
+  "quelle": "Registerbekanntmachung",
+  "rechtsform": "Gesellschaft mit beschränkter Haftung",
+  "regionen": [
+   "goettingen"
+  ],
+  "register": "HRB 306272",
+  "text": "Das Registergericht beabsichtigt, die im Handelsregister eingetragene Gesellschaft wegen Vermögenslosigkeit nach § 394 FamFG von Amts wegen zu löschen. Die Frist zur Erhebung eines Widerspruchs gegen die beabsichtigte Löschung wird auf 6 Wochen festgesetzt.",
+  "titel": "Löschungsankündigung",
+  "typ": "loeschungsankuendigung",
+  "unterart": ""
  },
  "a4fc07e7d1be861d": {
   "branchen": [

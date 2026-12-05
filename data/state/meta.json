@@ -174,7 +174,8 @@
    "Nabburg",
    "Oberviechtach",
    "Neunburg vorm Wald",
-   "Sulzbach-Rosenberg"
+   "Sulzbach-Rosenberg",
+   "Neunburg"
   ],
   "Ansbach": [
    "Rothenburg o. d. Tauber",
@@ -369,7 +370,8 @@
    "Euskirchen",
    "Bad Münstereifel",
    "Meckenheim",
-   "Bornheim"
+   "Bornheim",
+   "Bonn und Eschborn"
   ],
   "Braunschweig": [
    "Helmstedt",
@@ -388,7 +390,8 @@
    "Langelsheim",
    "Gevensleben",
    "Brome",
-   "Seesen"
+   "Seesen",
+   "Bad Gandersheim"
   ],
   "Bremen": [
    "Bremerhaven",
@@ -427,7 +430,8 @@
    "Zwickau",
    "Wilkau-Haßlau",
    "Königshain-Wiederau",
-   "Auerbach/Vogtl."
+   "Auerbach/Vogtl.",
+   "Hartha"
   ],
   "Coburg": [
    "Bad Staffelstein",
@@ -461,7 +465,8 @@
    "Coesfeld",
    "Gronau",
    "Rhede",
-   "Gescher"
+   "Gescher",
+   "Stadtlohn"
   ],
   "Cottbus": [
    "Schönefeld",
@@ -514,7 +519,8 @@
    "Erbach",
    "Malchen",
    "Schaafheim",
-   "Riedstadt"
+   "Riedstadt",
+   "Dieburg"
   ],
   "Deggendorf": [
    "Geiersthal",
@@ -647,7 +653,8 @@
    "Fahrdorf",
    "Wyk auf Föhr",
    "Dagebüll",
-   "Leck"
+   "Leck",
+   "Sörup"
   ],
   "Frankfurt (Oder)": [
    "Fürstenwalde/Spree",
@@ -764,7 +771,8 @@
    "Seelbach",
    "Gaienhofen",
    "Gundelfingen",
-   "Villingen-Schwenningen"
+   "Villingen-Schwenningen",
+   "Wolfach"
   ],
   "Friedberg": [
    "Friedberg (Hessen)",
@@ -779,7 +787,9 @@
    "Limeshain",
    "Nidda",
    "Friedberg/Hessen",
-   "Gedern"
+   "Gedern",
+   "Büdingen-Wolf",
+   "Münzenberg"
   ],
   "Fritzlar": [
    "Jesberg",
@@ -870,7 +880,8 @@
    "Gütersloh",
    "Rheda-Wiedenbrück",
    "Verl",
-   "Harsewinkel"
+   "Harsewinkel",
+   "Borgholzhausen"
   ],
   "Hagen": [
    "Hagen",
@@ -1053,7 +1064,8 @@
    "Nobitz",
    "Walschleben",
    "Waltershausen",
-   "Rastenberg"
+   "Rastenberg",
+   "Schmalkalden"
   ],
   "Kaiserslautern": [
    "Kaiserslautern",
@@ -1066,7 +1078,8 @@
    "Weilerbach",
    "Göllheim",
    "Kusel",
-   "Winnweiler"
+   "Winnweiler",
+   "Fischbach"
   ],
   "Kassel": [
    "Kassel",
@@ -1076,7 +1089,8 @@
    "Söhrewald",
    "Immenhausen",
    "Bad Karlshafen",
-   "Wolfhagen"
+   "Wolfhagen",
+   "Bad Emstal"
   ],
   "Kempten (Allgäu)": [
    "Biessenhofen",
@@ -1098,7 +1112,8 @@
    "Hindelang",
    "Durach",
    "Rückholz",
-   "Kaufbeuren-Neugablonz"
+   "Kaufbeuren-Neugablonz",
+   "Alpe Eck, Gemeinde Ofterschwang"
   ],
   "Kiel": [
    "Bad Bramstedt",
@@ -1138,7 +1153,8 @@
    "Kranenburg",
    "Wachtendonk",
    "Uedem",
-   "Rheinberg"
+   "Rheinberg",
+   "Goch"
   ],
   "Koblenz": [
    "Weisel",
@@ -1172,7 +1188,8 @@
    "Miehlen",
    "Glees",
    "Polch",
-   "Boppard"
+   "Boppard",
+   "Ulmen"
   ],
   "Korbach": [
    "Bad Arolsen",
@@ -1247,7 +1264,8 @@
    "Bodenkirchen, Ortsteil Bonbruck",
    "Pilsting",
    "Vilsbiburg",
-   "Arnstorf"
+   "Arnstorf",
+   "Weng, OT Hörmannsdorf"
   ],
   "Leipzig": [
    "Leipzig",
@@ -1263,7 +1281,8 @@
    "Delitzsch",
    "Grimma",
    "Rackwitz",
-   "Borna"
+   "Borna",
+   "Trebsen"
   ],
   "Lemgo": [
    "Detmold",
@@ -1308,7 +1327,9 @@
    "Birkenheide",
    "Lachen-Speyerdorf",
    "Neustadt an der Weinstrasse",
-   "Römerberg"
+   "Römerberg",
+   "Bobenheim-Roxheim",
+   "67269 Grünstadt"
   ],
   "Lübeck": [
    "Lübeck",
@@ -1368,7 +1389,9 @@
    "Barum",
    "Dannenberg",
    "Lüchow",
-   "Adendorf"
+   "Adendorf",
+   "Soltau",
+   "Wriedel"
   ],
   "Mainz": [
    "Mainz",
@@ -1437,7 +1460,10 @@
    "Östringen",
    "Knittlingen",
    "Pfinztal",
-   "Muggensturm"
+   "Muggensturm",
+   "Sasbachwalden",
+   "Ötisheim",
+   "Angelbachtal"
   ],
   "Marburg": [
    "Marburg/Lahn",
@@ -1491,7 +1517,8 @@
    "Kirchen",
    "Niederelbert",
    "Hattert",
-   "Neuwied"
+   "Neuwied",
+   "Wirges"
   ],
   "Mönchengladbach": [
    "Viersen",
@@ -1595,7 +1622,8 @@
    "Alling",
    "Eching",
    "Hallbergmoos",
-   "Hohenbrunn-Riemerling"
+   "Hohenbrunn-Riemerling",
+   "Putzbrunn"
   ],
   "Münster": [
    "Münster",
@@ -1730,7 +1758,8 @@
    "Lastrup",
    "Ganderkesee",
    "Westerstede",
-   "Damme"
+   "Damme",
+   "Höltinghausen"
   ],
   "Osnabrück": [
    "Melle",
@@ -1772,7 +1801,8 @@
    "Bissendorf",
    "Salzbergen",
    "Neuenkirchen",
-   "Sögel"
+   "Sögel",
+   "Meppen/Ems"
   ],
   "Paderborn": [
    "Lippstadt",
@@ -1814,7 +1844,8 @@
    "Hohenfelde",
    "Ellerbek",
    "Tornesch/Ahrenlohe",
-   "Glückstadt"
+   "Glückstadt",
+   "Kellinghusen"
   ],
   "Potsdam": [
    "Potsdam",
@@ -1876,7 +1907,9 @@
    "Bützow",
    "Rerik",
    "Elmenhorst-Lichtenhagen",
-   "Bastorf"
+   "Bastorf",
+   "Thulendorf",
+   "Bad Doberan"
   ],
   "Rudolstadt": [
    "Rudolstadt",
@@ -2026,7 +2059,8 @@
    "Stendal",
    "Biederitz",
    "Naumburg (Saale)",
-   "Osternienburger Land"
+   "Osternienburger Land",
+   "Petersberg"
   ],
   "Stralsund": [
    "Saal",
@@ -2170,7 +2204,10 @@
    "Plüderhausen",
    "Haiterbach",
    "Unterreichenbach",
-   "Bad Liebenzell"
+   "Bad Liebenzell",
+   "Wolpertshausen",
+   "Calw",
+   "Haigerloch"
   ],
   "Tostedt": [
    "Neu Wulmstorf",
@@ -2192,7 +2229,8 @@
    "Buchholz i. d. N.",
    "Oldendorf",
    "Beverstedt-Wellen",
-   "Beverstedt"
+   "Beverstedt",
+   "Ahlerstedt"
   ],
   "Traunstein": [
    "Traunstein",
@@ -2377,7 +2415,8 @@
    "Bengel",
    "Leiwen/Mosel",
    "Irrel",
-   "Hinzert-Pölert"
+   "Hinzert-Pölert",
+   "Bernkastel-Kues"
   ],
   "Wuppertal": [
    "Wuppertal",
@@ -2421,7 +2460,8 @@
    "df24ca206bb7ab09",
    "1bc9cbfd5d653377",
    "28382ed35f434fe2",
-   "7e8472ba52d2d860"
+   "7e8472ba52d2d860",
+   "93cfa77f49bf45ac"
   ],
   "goettingen": [
    "0bf76773aebb8f5f",
@@ -2435,7 +2475,9 @@
    "8fe9a4307bcc67a0",
    "1bc9cbfd5d653377",
    "6888038fc2039d39",
-   "7e8472ba52d2d860"
+   "7e8472ba52d2d860",
+   "93cfa77f49bf45ac",
+   "9863c00f1dab7e72"
   ],
   "halberstadt": [
    "6fb959b21cf4e640",
@@ -2458,14 +2500,16 @@
    "150dec847f319d70",
    "28382ed35f434fe2",
    "6888038fc2039d39",
-   "7e8472ba52d2d860"
+   "7e8472ba52d2d860",
+   "93cfa77f49bf45ac"
   ],
   "wolfsburg": [
    "6dd8a0e1bb1b69a3",
    "073c4fb5231870f4",
    "31b6769bfe195ba5",
    "e789ce70750f611e",
-   "df24ca206bb7ab09"
+   "df24ca206bb7ab09",
+   "93cfa77f49bf45ac"
   ]
  },
  "suche_baseline": [
@@ -2782,7 +2826,74 @@
   "Kassel|Gebäudetechnik*|||",
   "Kassel|Klima* Photovoltaik* Solar* Installation* Energietechnik*|||",
   "Coburg|Elektro* Sanitär* Heizung* Haustechnik* Gebäudetechnik*|||",
-  "Coburg|Klima* Photovoltaik* Solar* Installation* Energietechnik*|||"
+  "Coburg|Klima* Photovoltaik* Solar* Installation* Energietechnik*|||",
+  "Jena|Elektro*|HRB|8|Rastenberg",
+  "Jena|Elektro*|HRB|8|Schmalkalden",
+  "Jena|Elektro*|HRB|8|Walschleben",
+  "Jena|Elektro*|HRB|8|Waltershausen",
+  "Jena|Sanitär*|HRB|8|Leinefelde-Worbis",
+  "Jena|Sanitär*|HRB|8|Niederorschel",
+  "Jena|Sanitär*|HRB|8|Nordhausen",
+  "Jena|Sanitär*|HRB|8|Ohrdruf",
+  "Jena|Sanitär*|HRB|8|Rastenberg",
+  "Jena|Sanitär*|HRB|8|Schmalkalden",
+  "Jena|Sanitär*|HRB|8|Tüttleben",
+  "Jena|Sanitär*|HRB|8|Walschleben",
+  "Jena|Sanitär*|HRB|8|Waltershausen",
+  "Jena|Sanitär*|HRB|8|Werther",
+  "Jena|Sanitär*|HRB|8|Wutha-Farnroda",
+  "Jena|Sanitär*|HRB|1|",
+  "Jena|Sanitär*|HRB|16|",
+  "Jena|Heizung*|HRA||",
+  "Jena|Heizung*|HRB|8|Am Etterberg",
+  "Jena|Heizung*|HRB|8|Am Ettersberg",
+  "Jena|Heizung*|HRB|8|Bad Langensalza",
+  "Jena|Heizung*|HRB|8|Bad Lobenstein",
+  "Jena|Heizung*|HRB|8|Bad Salzungen",
+  "Jena|Heizung*|HRB|8|Dingelstädt",
+  "Jena|Heizung*|HRB|8|Ebeleben",
+  "Jena|Heizung*|HRB|8|Eisenach",
+  "Jena|Heizung*|HRB|8|Floh-Seligenthal",
+  "Jena|Heizung*|HRB|8|Gebesee",
+  "Jena|Heizung*|HRB|8|Gotha",
+  "Jena|Heizung*|HRB|8|Kölleda",
+  "Jena|Heizung*|HRB|8|Leinefelde-Worbis",
+  "Jena|Heizung*|HRB|8|Niederorschel",
+  "Jena|Heizung*|HRB|8|Nordhausen",
+  "Jena|Heizung*|HRB|8|Ohrdruf",
+  "Jena|Heizung*|HRB|8|Rastenberg",
+  "Jena|Heizung*|HRB|8|Schmalkalden",
+  "Jena|Heizung*|HRB|8|Tüttleben",
+  "Jena|Heizung*|HRB|8|Walschleben",
+  "Jena|Heizung*|HRB|8|Waltershausen",
+  "Jena|Heizung*|HRB|8|Werther",
+  "Jena|Heizung*|HRB|8|Wutha-Farnroda",
+  "Jena|Heizung*|HRB|1|",
+  "Jena|Heizung*|HRB|16|",
+  "Jena|Haustechnik*|HRA||",
+  "Jena|Haustechnik*|HRB|8|Am Etterberg",
+  "Jena|Haustechnik*|HRB|8|Am Ettersberg",
+  "Jena|Haustechnik*|HRB|8|Bad Langensalza",
+  "Jena|Haustechnik*|HRB|8|Bad Lobenstein",
+  "Jena|Haustechnik*|HRB|8|Bad Salzungen",
+  "Jena|Haustechnik*|HRB|8|Dingelstädt",
+  "Jena|Haustechnik*|HRB|8|Ebeleben",
+  "Jena|Haustechnik*|HRB|8|Eisenach",
+  "Jena|Haustechnik*|HRB|8|Floh-Seligenthal",
+  "Jena|Haustechnik*|HRB|8|Gebesee",
+  "Jena|Haustechnik*|HRB|8|Gotha",
+  "Jena|Haustechnik*|HRB|8|Kölleda",
+  "Jena|Haustechnik*|HRB|8|Leinefelde-Worbis",
+  "Jena|Haustechnik*|HRB|8|Niederorschel",
+  "Jena|Haustechnik*|HRB|8|Nordhausen",
+  "Jena|Haustechnik*|HRB|8|Ohrdruf",
+  "Jena|Haustechnik*|HRB|8|Rastenberg",
+  "Jena|Haustechnik*|HRB|8|Schmalkalden",
+  "Jena|Haustechnik*|HRB|8|Tüttleben",
+  "Jena|Haustechnik*|HRB|8|Walschleben",
+  "Jena|Haustechnik*|HRB|8|Waltershausen",
+  "Jena|Haustechnik*|HRB|8|Werther",
+  "Jena|Haustechnik*|HRB|8|Wutha-Farnroda"
  ],
- "suche_position": 26
+ "suche_position": 29
 }

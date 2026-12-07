@@ -1876,7 +1876,9 @@
    "Jüterbog",
    "Mahlow",
    "Schönwalde-Glien",
-   "Beelitz"
+   "Beelitz",
+   "Friesack",
+   "Märkisch Luch"
   ],
   "Recklinghausen": [
    "Herten",
@@ -2461,7 +2463,8 @@
    "1bc9cbfd5d653377",
    "28382ed35f434fe2",
    "7e8472ba52d2d860",
-   "93cfa77f49bf45ac"
+   "93cfa77f49bf45ac",
+   "8491c87107b0ba59"
   ],
   "goettingen": [
    "0bf76773aebb8f5f",
@@ -2477,7 +2480,8 @@
    "6888038fc2039d39",
    "7e8472ba52d2d860",
    "93cfa77f49bf45ac",
-   "9863c00f1dab7e72"
+   "9863c00f1dab7e72",
+   "8491c87107b0ba59"
   ],
   "halberstadt": [
    "6fb959b21cf4e640",
@@ -2486,7 +2490,8 @@
    "e789ce70750f611e",
    "df24ca206bb7ab09",
    "1bc9cbfd5d653377",
-   "7e8472ba52d2d860"
+   "7e8472ba52d2d860",
+   "8491c87107b0ba59"
   ],
   "hannover": [
    "292874925cac50d3",
@@ -2501,7 +2506,8 @@
    "28382ed35f434fe2",
    "6888038fc2039d39",
    "7e8472ba52d2d860",
-   "93cfa77f49bf45ac"
+   "93cfa77f49bf45ac",
+   "8491c87107b0ba59"
   ],
   "wolfsburg": [
    "6dd8a0e1bb1b69a3",
@@ -2509,7 +2515,8 @@
    "31b6769bfe195ba5",
    "e789ce70750f611e",
    "df24ca206bb7ab09",
-   "93cfa77f49bf45ac"
+   "93cfa77f49bf45ac",
+   "8491c87107b0ba59"
   ]
  },
  "suche_baseline": [
@@ -2895,5 +2902,5 @@
   "Jena|Haustechnik*|HRB|8|Werther",
   "Jena|Haustechnik*|HRB|8|Wutha-Farnroda"
  ],
- "suche_position": 29
+ "suche_position": 11
 }

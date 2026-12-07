@@ -110,6 +110,42 @@
   "typ": "insolvenz_sonstige"
  },
  {
+  "anschrift_ort": "Nordstemmen",
+  "anzahl_eintragungen": "1",
+  "branchen": [
+   "SHK"
+  ],
+  "datum": "2026-11-30",
+  "entfernung_km": 23.7,
+  "erfasst_am": "2026-12-07T08:10:04",
+  "firma": "Haustechnik Raubinger GmbH",
+  "gegenstand": "Planung, Projektierung, Beratung, Installation, Montage, Wartung und Reparatur von sanitären Anlagen, Heizungs- und Lüftungsbauten sowie von Systemen im Bereich der erneuerbaren Energien und der allgemeinen Versorgungstechnik, Groß- und Einzelhandel sowie Online-Handel mit Sanitär- und Heizungsbedarf, Armaturen, Fliesen, Werkzeugen, technischen Anlagen und Baustoffen aller Art, Vermietung von Wohnraum.",
+  "gericht": "Hildesheim",
+  "historie": [],
+  "id": "8491c87107b0ba59",
+  "kapital": "25.000,00 EUR",
+  "land": "Niedersachsen",
+  "letzte_eintragung": "2026-11-30",
+  "link": "https://www.handelsregister.de/rp_web/erweitertesuche/welcome.xhtml",
+  "ort": "Nordstemmen",
+  "plz": "31171",
+  "quelle": "Unternehmenssuche",
+  "regionen": [
+   "hannover",
+   "braunschweig",
+   "goettingen",
+   "halberstadt",
+   "wolfsburg"
+  ],
+  "register": "HRB 211125",
+  "satzungsdatum": "2026-09-14",
+  "status": "aktuell",
+  "strasse": "Hallerstraße 1",
+  "text": "",
+  "titel": "Neugründung",
+  "typ": "neugruendung"
+ },
+ {
   "aktenzeichen": "15 IN 114/22",
   "branchen": [
    "Elektro"

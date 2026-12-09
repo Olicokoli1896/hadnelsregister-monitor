@@ -259,7 +259,9 @@
    "Gundelfingen a.d.Donau",
    "Asbach-Bäumenheim",
    "Fischach",
-   "Lauingen"
+   "Lauingen",
+   "Meitingen",
+   "Landsberg a. Lech"
   ],
   "Aurich": [
    "Leer",
@@ -314,7 +316,8 @@
    "Bünde",
    "Bad Oeynhausen",
    "Löhne",
-   "Rahden"
+   "Rahden",
+   "Spenge"
   ],
   "Bamberg": [
    "Forchheim",
@@ -340,7 +343,8 @@
    "Bundorf, OT Neuses",
    "Hirschaid",
    "Oberhaid",
-   "Staffelbach"
+   "Staffelbach",
+   "Pretzfeld"
   ],
   "Bayreuth": [
    "Kulmbach",
@@ -351,7 +355,8 @@
    "Ahorntal",
    "Gefrees-Böseneck",
    "Weidenberg OT Untersteinach",
-   "Gesees"
+   "Gesees",
+   "Wirsberg"
   ],
   "Berlin (Charlottenburg)": [
    "Berlin"
@@ -431,7 +436,9 @@
    "Wilkau-Haßlau",
    "Königshain-Wiederau",
    "Auerbach/Vogtl.",
-   "Hartha"
+   "Hartha",
+   "Kurort Oberwiesenthal",
+   "Meerane"
   ],
   "Coburg": [
    "Bad Staffelstein",
@@ -535,7 +542,8 @@
    "Hengersberg",
    "Metten",
    "Regen",
-   "Bodenmais"
+   "Bodenmais",
+   "Viechtach"
   ],
   "Dortmund": [
    "Selm",
@@ -578,7 +586,9 @@
    "Seifhennersdorf",
    "Großröhrsdorf",
    "Nebelschütz",
-   "Priestewitz"
+   "Priestewitz",
+   "Spreetal",
+   "Hoyerswerda"
   ],
   "Duisburg": [
    "Duisburg",
@@ -772,7 +782,8 @@
    "Gaienhofen",
    "Gundelfingen",
    "Villingen-Schwenningen",
-   "Wolfach"
+   "Wolfach",
+   "Weisweil"
   ],
   "Friedberg": [
    "Friedberg (Hessen)",
@@ -802,7 +813,8 @@
    "Niedenstein",
    "Neuental",
    "Melsungen",
-   "Fritzlar"
+   "Fritzlar",
+   "Knüllwald"
   ],
   "Fulda": [
    "Fulda",
@@ -841,7 +853,8 @@
    "Neustadt a.d. Aisch",
    "Neustadt a.d.Aisch",
    "Stein",
-   "Cadolzburg"
+   "Cadolzburg",
+   "Langenzenn"
   ],
   "Gelsenkirchen": [
    "Bottrop",
@@ -881,7 +894,8 @@
    "Rheda-Wiedenbrück",
    "Verl",
    "Harsewinkel",
-   "Borgholzhausen"
+   "Borgholzhausen",
+   "Rietberg"
   ],
   "Hagen": [
    "Hagen",
@@ -1065,7 +1079,8 @@
    "Walschleben",
    "Waltershausen",
    "Rastenberg",
-   "Schmalkalden"
+   "Schmalkalden",
+   "Bad Liebenstein"
   ],
   "Kaiserslautern": [
    "Kaiserslautern",
@@ -1079,7 +1094,8 @@
    "Göllheim",
    "Kusel",
    "Winnweiler",
-   "Fischbach"
+   "Fischbach",
+   "Rockenhausen"
   ],
   "Kassel": [
    "Kassel",
@@ -1136,7 +1152,9 @@
    "Altenholz",
    "Seedorf",
    "Sülfeld",
-   "Preetz"
+   "Preetz",
+   "Achterwehr",
+   "Mühbrook"
   ],
   "Kleve": [
    "Bedburg-Hau",
@@ -1265,7 +1283,8 @@
    "Pilsting",
    "Vilsbiburg",
    "Arnstorf",
-   "Weng, OT Hörmannsdorf"
+   "Weng, OT Hörmannsdorf",
+   "Dingolfing"
   ],
   "Leipzig": [
    "Leipzig",
@@ -1297,7 +1316,8 @@
    "Weilburg",
    "Dornburg",
    "Limburg a. d. Lahn",
-   "Hadamar"
+   "Hadamar",
+   "Limburg a.d. Lahn"
   ],
   "Ludwigshafen a.Rhein (Ludwigshafen)": [
    "Ludwigshafen/Rhein",
@@ -1365,7 +1385,10 @@
    "Meddewade",
    "Lauenburg",
    "Schwarzenbek",
-   "Brunstorf"
+   "Brunstorf",
+   "Elmenhorst",
+   "Lasbek",
+   "Oldenburg in Holstein"
   ],
   "Lüneburg": [
    "Garstedt",
@@ -1463,7 +1486,8 @@
    "Muggensturm",
    "Sasbachwalden",
    "Ötisheim",
-   "Angelbachtal"
+   "Angelbachtal",
+   "Oberderdingen"
   ],
   "Marburg": [
    "Marburg/Lahn",
@@ -1623,7 +1647,10 @@
    "Eching",
    "Hallbergmoos",
    "Hohenbrunn-Riemerling",
-   "Putzbrunn"
+   "Putzbrunn",
+   "Schwabhausen",
+   "Aßling",
+   "Berlin und München"
   ],
   "Münster": [
    "Münster",
@@ -1640,7 +1667,9 @@
    "Malchin",
    "Lehsten",
    "Südmüritz OT Zielow",
-   "Löcknitz"
+   "Löcknitz",
+   "Friedland",
+   "Grabowhöfe"
   ],
   "Neuruppin": [
    "Hennigsdorf",
@@ -1802,7 +1831,8 @@
    "Salzbergen",
    "Neuenkirchen",
    "Sögel",
-   "Meppen/Ems"
+   "Meppen/Ems",
+   "Rhede (Ems)"
   ],
   "Paderborn": [
    "Lippstadt",
@@ -1878,7 +1908,8 @@
    "Schönwalde-Glien",
    "Beelitz",
    "Friesack",
-   "Märkisch Luch"
+   "Märkisch Luch",
+   "Werder (Havel)"
   ],
   "Recklinghausen": [
    "Herten",
@@ -1896,7 +1927,9 @@
    "Tegernheim",
    "Regenstauf",
    "Donaustauf",
-   "Neutraubling"
+   "Neutraubling",
+   "Wörth a.d. Donau",
+   "Wörth a. d. Donau"
   ],
   "Rostock": [
    "Großen Luckow",
@@ -1911,7 +1944,8 @@
    "Elmenhorst-Lichtenhagen",
    "Bastorf",
    "Thulendorf",
-   "Bad Doberan"
+   "Bad Doberan",
+   "Schwaan"
   ],
   "Rudolstadt": [
    "Rudolstadt",
@@ -1961,7 +1995,8 @@
    "Fuchsstadt",
    "Bastheim",
    "Bad Kissingen",
-   "Hammelburg"
+   "Hammelburg",
+   "Herbstadt"
   ],
   "Schwerin": [
    "Cambs",
@@ -2209,7 +2244,10 @@
    "Bad Liebenzell",
    "Wolpertshausen",
    "Calw",
-   "Haigerloch"
+   "Haigerloch",
+   "Freudental",
+   "Kolbingen",
+   "Gosheim"
   ],
   "Tostedt": [
    "Neu Wulmstorf",
@@ -2322,7 +2360,8 @@
    "Altshausen",
    "Essingen",
    "Donzdorf",
-   "Blaubeuren"
+   "Blaubeuren",
+   "Ertingen"
   ],
   "Walsrode": [
    "Langwedel-Etelsen",
@@ -2354,7 +2393,8 @@
    "Hoya",
    "Schwarmstedt",
    "Lilienthal",
-   "Asendorf"
+   "Asendorf",
+   "Barnstorf"
   ],
   "Weiden i. d. OPf.": [
    "Oberbibrach",
@@ -2418,7 +2458,8 @@
    "Leiwen/Mosel",
    "Irrel",
    "Hinzert-Pölert",
-   "Bernkastel-Kues"
+   "Bernkastel-Kues",
+   "Mehring"
   ],
   "Wuppertal": [
    "Wuppertal",
@@ -2443,7 +2484,9 @@
    "Wiesthal",
    "Schwarzach a. Main",
    "Triefenstein",
-   "Wiesenbronn"
+   "Wiesenbronn",
+   "Margetshöchheim",
+   "Unterpleichfeld"
   ],
   "Zweibrücken": [
    "Pirmasens",
@@ -2902,5 +2945,5 @@
   "Jena|Haustechnik*|HRB|8|Werther",
   "Jena|Haustechnik*|HRB|8|Wutha-Farnroda"
  ],
- "suche_position": 11
+ "suche_position": 19
 }

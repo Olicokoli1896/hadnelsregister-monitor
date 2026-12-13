@@ -1,5 +1,30 @@
 [
  {
+  "aktenzeichen": "910 IN 504/26 - 6 -",
+  "branchen": [
+   "SHK"
+  ],
+  "datum": "2026-12-11",
+  "entfernung_km": 37.4,
+  "erfasst_am": "2026-12-13T05:08:12",
+  "firma": "Kizilboga Heizung-Sanitär-Klima GmbH",
+  "gericht": "Hannover",
+  "id": "e53a575c32030467",
+  "insolvenzgericht": "Hannover",
+  "link": "https://neu.insolvenzbekanntmachungen.de/ap/suche.jsf",
+  "ort": "Neustadt a. Rbge.",
+  "quelle": "Insolvenzbekanntmachung",
+  "regionen": [
+   "braunschweig",
+   "goettingen",
+   "halberstadt"
+  ],
+  "register": "HRB 211955",
+  "text": "Aktenzeichen 910 IN 504/26 - 6 -, Insolvenzgericht Hannover",
+  "titel": "Insolvenzbekanntmachung",
+  "typ": "insolvenz_sonstige"
+ },
+ {
   "aktenzeichen": "902 IN 594/26 - 8 -",
   "branchen": [
    "SHK"

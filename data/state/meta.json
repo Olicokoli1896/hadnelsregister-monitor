@@ -261,7 +261,8 @@
    "Fischach",
    "Lauingen",
    "Meitingen",
-   "Landsberg a. Lech"
+   "Landsberg a. Lech",
+   "Langweid a.Lech"
   ],
   "Aurich": [
    "Leer",
@@ -280,7 +281,9 @@
    "Esens",
    "Hesel",
    "Rhauderfehn-Burlage",
-   "Großefehn"
+   "Großefehn",
+   "Rechtsupweg",
+   "Rhauderfehn"
   ],
   "Bad Hersfeld": [
    "Bad Hersfeld",
@@ -1274,7 +1277,8 @@
    "Eppstein",
    "Schwalbach am Taunus",
    "Schmitten im Taunus",
-   "Königstein im Taunus"
+   "Königstein im Taunus",
+   "Kelkheim (Taunus)"
   ],
   "Landau": [
    "Landau in der Pfalz",
@@ -1676,7 +1680,8 @@
    "Aßling",
    "Berlin und München",
    "Schliersee",
-   "Ottobrunn"
+   "Ottobrunn",
+   "Weyarn"
   ],
   "Münster": [
    "Münster",
@@ -1973,7 +1978,8 @@
    "Bastorf",
    "Thulendorf",
    "Bad Doberan",
-   "Schwaan"
+   "Schwaan",
+   "Neubukow"
   ],
   "Rudolstadt": [
    "Rudolstadt",
@@ -2439,7 +2445,8 @@
    "Kemnath",
    "Altenstadt a.d.Waldnaab",
    "Fuchsmühl",
-   "Moosbach"
+   "Moosbach",
+   "Leuchtenberg, Ortsteil Döllnitz"
   ],
   "Wetzlar": [
    "Wetzlar-Hermannstein",
@@ -2454,7 +2461,8 @@
    "Solms",
    "Dillenburg",
    "Siegbach-Tringenstein",
-   "Herborn"
+   "Herborn",
+   "Dietzhölztal"
   ],
   "Wiesbaden": [
    "Taunusstein",
@@ -2544,7 +2552,8 @@
    "28382ed35f434fe2",
    "7e8472ba52d2d860",
    "93cfa77f49bf45ac",
-   "8491c87107b0ba59"
+   "8491c87107b0ba59",
+   "e53a575c32030467"
   ],
   "goettingen": [
    "0bf76773aebb8f5f",
@@ -2561,7 +2570,8 @@
    "7e8472ba52d2d860",
    "93cfa77f49bf45ac",
    "9863c00f1dab7e72",
-   "8491c87107b0ba59"
+   "8491c87107b0ba59",
+   "e53a575c32030467"
   ],
   "halberstadt": [
    "6fb959b21cf4e640",
@@ -2571,7 +2581,8 @@
    "df24ca206bb7ab09",
    "1bc9cbfd5d653377",
    "7e8472ba52d2d860",
-   "8491c87107b0ba59"
+   "8491c87107b0ba59",
+   "e53a575c32030467"
   ],
   "hannover": [
    "292874925cac50d3",
@@ -2988,7 +2999,12 @@
   "Jena|Heizung*|HRB|8|Bad Liebenstein",
   "Jena|Heizung*|HRB|8|Hörselberg-Hainich",
   "Jena|Haustechnik*|HRB|8|Bad Liebenstein",
-  "Jena|Haustechnik*|HRB|8|Hörselberg-Hainich"
+  "Jena|Haustechnik*|HRB|8|Hörselberg-Hainich",
+  "Jena|Haustechnik*|HRB|1|",
+  "Jena|Haustechnik*|HRB|16|",
+  "Jena|Gebäudetechnik*|||",
+  "Jena|Klima*|||",
+  "Jena|Photovoltaik*|||"
  ],
  "suche_position": 26
 }

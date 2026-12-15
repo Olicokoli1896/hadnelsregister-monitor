@@ -226,7 +226,8 @@
    "Goldbach",
    "Erlenbach a.Main",
    "Erlenbach am Main",
-   "Bürgstadt/Main"
+   "Bürgstadt/Main",
+   "Hösbach"
   ],
   "Augsburg": [
    "Höchstädt a. d. Donau",
@@ -348,7 +349,8 @@
    "Hirschaid",
    "Oberhaid",
    "Staffelbach",
-   "Pretzfeld"
+   "Pretzfeld",
+   "Lauter"
   ],
   "Bayreuth": [
    "Kulmbach",
@@ -443,7 +445,9 @@
    "Auerbach/Vogtl.",
    "Hartha",
    "Kurort Oberwiesenthal",
-   "Meerane"
+   "Meerane",
+   "Schöneck/Vogtl.",
+   "Callenberg"
   ],
   "Coburg": [
    "Bad Staffelstein",
@@ -492,7 +496,8 @@
    "Bestensee",
    "Schulzendorf",
    "Vetschau/Spreewald",
-   "Guhrow"
+   "Guhrow",
+   "Wildau"
   ],
   "Darmstadt": [
    "Mörfelden-Walldorf",
@@ -548,7 +553,8 @@
    "Metten",
    "Regen",
    "Bodenmais",
-   "Viechtach"
+   "Viechtach",
+   "Teisnach"
   ],
   "Dortmund": [
    "Selm",
@@ -596,7 +602,8 @@
    "Hoyerswerda",
    "Haselbachtal OT Gersdorf",
    "Doberschau Gaußig",
-   "Glashütte"
+   "Glashütte",
+   "Niesky"
   ],
   "Duisburg": [
    "Duisburg",
@@ -794,7 +801,8 @@
    "Weisweil",
    "Schluchsee",
    "Lahr",
-   "Herbolzheim"
+   "Herbolzheim",
+   "Bötzingen"
   ],
   "Friedberg": [
    "Friedberg (Hessen)",
@@ -1022,7 +1030,8 @@
    "Großmehring",
    "Kösching",
    "Singenbach",
-   "Waidhofen"
+   "Waidhofen",
+   "Ernsgaden"
   ],
   "Iserlohn": [
    "Herscheid",
@@ -1100,7 +1109,8 @@
    "Bad Liebenstein",
    "Hörselberg-Hainich",
    "Uhlstädt-Kirchhasel",
-   "Korbußen"
+   "Korbußen",
+   "Geroda"
   ],
   "Kaiserslautern": [
    "Kaiserslautern",
@@ -1230,7 +1240,8 @@
    "Glees",
    "Polch",
    "Boppard",
-   "Ulmen"
+   "Ulmen",
+   "Laudert"
   ],
   "Korbach": [
    "Bad Arolsen",
@@ -1414,7 +1425,8 @@
    "Brunstorf",
    "Elmenhorst",
    "Lasbek",
-   "Oldenburg in Holstein"
+   "Oldenburg in Holstein",
+   "Ahrensbök"
   ],
   "Lüneburg": [
    "Garstedt",
@@ -1681,7 +1693,9 @@
    "Berlin und München",
    "Schliersee",
    "Ottobrunn",
-   "Weyarn"
+   "Weyarn",
+   "Garching b.München",
+   "Planegg, Ortsteil Martinsried"
   ],
   "Münster": [
    "Münster",
@@ -1865,7 +1879,8 @@
    "Neuenkirchen",
    "Sögel",
    "Meppen/Ems",
-   "Rhede (Ems)"
+   "Rhede (Ems)",
+   "Lengerich"
   ],
   "Paderborn": [
    "Lippstadt",
@@ -1979,7 +1994,9 @@
    "Thulendorf",
    "Bad Doberan",
    "Schwaan",
-   "Neubukow"
+   "Neubukow",
+   "Kröpelin",
+   "Sanitz"
   ],
   "Rudolstadt": [
    "Rudolstadt",
@@ -2030,7 +2047,8 @@
    "Bastheim",
    "Bad Kissingen",
    "Hammelburg",
-   "Herbstadt"
+   "Herbstadt",
+   "Bad Brückenau"
   ],
   "Schwerin": [
    "Cambs",
@@ -2309,7 +2327,8 @@
    "Oldendorf",
    "Beverstedt-Wellen",
    "Beverstedt",
-   "Ahlerstedt"
+   "Ahlerstedt",
+   "Otterndorf"
   ],
   "Traunstein": [
    "Traunstein",
@@ -2401,7 +2420,8 @@
    "Donzdorf",
    "Blaubeuren",
    "Ertingen",
-   "Meßkirch"
+   "Meßkirch",
+   "Schwendi"
   ],
   "Walsrode": [
    "Langwedel-Etelsen",
@@ -2539,7 +2559,9 @@
    "Breitenbach",
    "Zweibrücken",
    "Weselberg",
-   "Kindsbach"
+   "Kindsbach",
+   "Dahn",
+   "Contwig"
   ]
  },
  "mail_gesendet": {

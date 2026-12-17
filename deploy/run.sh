@@ -14,6 +14,10 @@
 # sonst ~/.config/hr-monitor.env). Vorlage: deploy/hr-monitor.env.example
 set -uo pipefail
 
+# Alles in einer Funktion: bash liest sie vollständig ein, bevor sie läuft. So schadet
+# es nicht, wenn "git merge" weiter unten diese Datei während des Laufs aktualisiert.
+main() {
+
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_DIR"
 BRANCH="${HR_BRANCH:-main}"
@@ -28,10 +32,22 @@ if ! flock -n 9; then
   exit 0
 fi
 
-# Zugangsdaten laden (nur falls nicht schon von systemd/Docker gesetzt)
+# Zugangsdaten laden (Zeilen NAME=Wert; Werte dürfen Leerzeichen und <> enthalten)
+load_env() {
+  local line key
+  while IFS= read -r line || [ -n "$line" ]; do
+    line="${line%$'\r'}"
+    case "$line" in ''|\#*) continue ;; esac
+    key="${line%%=*}"
+    [ "$key" = "$line" ] && continue
+    key="${key//[[:space:]]/}"
+    [[ "$key" =~ ^[A-Za-z_][A-Za-z0-9_]*$ ]] || continue
+    export "$key=${line#*=}"
+  done < "$1"
+}
 for f in "${HR_ENV_FILE:-}" /etc/hr-monitor.env "$HOME/.config/hr-monitor.env"; do
   if [ -n "$f" ] && [ -r "$f" ]; then
-    set -a; . "$f"; set +a
+    load_env "$f"
     break
   fi
 done
@@ -89,7 +105,7 @@ else
       -c user.email="${GIT_AUTHOR_EMAIL:-hr-monitor-bot@users.noreply.github.com}" \
       commit -q -m "Update $(date -u +%Y-%m-%d)"
   push_ok() {
-    git pull -q --rebase origin "$BRANCH" || { git rebase --abort; return 1; }
+    git pull -q --rebase --autostash origin "$BRANCH" || { git rebase --abort; return 1; }
     git push -q origin "HEAD:$BRANCH"
   }
   if retry push_ok; then
@@ -101,3 +117,7 @@ else
 fi
 log "Fertig"
 exit $rc
+}
+
+main "$@"
+exit $?

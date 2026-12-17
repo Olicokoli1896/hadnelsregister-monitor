@@ -7,7 +7,8 @@ Elektrobetrieben** in frei wählbaren Regionen (Stadt + Radius). Ergebnis:
   Ereignisart, Branche und Freitext, und allen Eckdaten zu jedem Eintrag,
 * **E-Mails pro Region** an eigene Verteiler, wahlweise mit allen Einträgen im Text oder
   nur mit Zusammenfassung und Link auf die Übersichtsseite,
-* **Aktualisierung alle zwei Tage** über GitHub Actions.
+* **Aktualisierung alle zwei Tage** auf einem eigenen Server (systemd-Timer, cron oder
+  Docker, siehe [`deploy/README.md`](deploy/README.md)) oder über GitHub Actions.
 
 Voreingestellte Regionen: **Hannover, Braunschweig, Göttingen, Halberstadt, Wolfsburg**,
 jeweils 100 km Umkreis, jede mit eigenem Verteiler.
@@ -99,6 +100,9 @@ python -m hr_monitor mail --dry-run               # Mails als Dateien nach out/ 
 ```
 
 ### 3. Automatisch über GitHub Actions
+
+> **Eigener Server:** Anleitung in [`deploy/README.md`](deploy/README.md). Der Workflow
+> unten hat dann keinen Zeitplan mehr und dient nur noch als Notlösung.
 
 1. **E-Mail-Versand über Gmail einrichten** (siehe nächster Abschnitt).
 2. **Website bei Cloudflare Pages veröffentlichen** (siehe Abschnitt 5). GitHub Pages

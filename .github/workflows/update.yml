@@ -1,11 +1,11 @@
 name: Handelsregister-Update
 
 on:
-  schedule:
-    # alle zwei Tage um 03:17 Uhr UTC (04:17 / 05:17 Uhr deutscher Zeit).
-    # Hinweis: */2 bezieht sich auf den Kalendertag (1., 3., 5. …); am Monatsende
-    # kann der Abstand daher einmal einen oder drei Tage betragen.
-    - cron: "17 3 */2 * *"
+  # Der regelmäßige Lauf findet auf dem eigenen Server statt (siehe deploy/README.md).
+  # Hier nur noch manueller Start, z. B. als Notlösung, wenn der Server ausfällt.
+  # Zurück zu GitHub Actions: die folgenden zwei Zeilen wieder einkommentieren.
+  # schedule:
+  #   - cron: "17 3 */2 * *"
   workflow_dispatch:
     inputs:
       no_mail:

@@ -1,0 +1,14 @@
+# Start eines Laufs:   docker compose -f deploy/docker-compose.yml run --rm hr-monitor
+# Ohne Mails:          docker compose -f deploy/docker-compose.yml run --rm hr-monitor --no-mail
+# Zeitsteuerung über cron auf dem Host, siehe deploy/README.md.
+services:
+  hr-monitor:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: /etc/hr-monitor.env
+    volumes:
+      - ..:/repo
+      # SSH-Deploy-Key für den Push nach GitHub (nur lesbar)
+      - ${HR_SSH_DIR:-~/.ssh}:/root/.ssh:ro
+    restart: "no"

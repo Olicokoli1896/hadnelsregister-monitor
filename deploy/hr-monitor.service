@@ -1,0 +1,23 @@
+[Unit]
+Description=Handelsregister-Monitor (Abruf, Website, Mails)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=hrmonitor
+Group=hrmonitor
+WorkingDirectory=/opt/hr-monitor
+EnvironmentFile=/etc/hr-monitor.env
+Environment=TZ=Europe/Berlin
+ExecStart=/opt/hr-monitor/deploy/run.sh
+# Kein enges Zeitlimit wie bei GitHub Actions; 20 Stunden als Notbremse
+TimeoutStartSec=20h
+Nice=10
+# Etwas Härtung
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target

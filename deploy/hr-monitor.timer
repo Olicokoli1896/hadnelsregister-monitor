@@ -1,0 +1,12 @@
+[Unit]
+Description=Handelsregister-Monitor alle zwei Tage starten
+
+[Timer]
+# Wie bisher: an ungeraden Kalendertagen um 04:17 Uhr deutscher Zeit
+OnCalendar=*-*-01/2 04:17:00 Europe/Berlin
+# War der Server zur Startzeit aus, wird der Lauf nachgeholt
+Persistent=true
+RandomizedDelaySec=5min
+
+[Install]
+WantedBy=timers.target

@@ -1,5 +1,28 @@
 [
  {
+  "aktenzeichen": "43 IN 889/23",
+  "branchen": [
+   "Elektro"
+  ],
+  "datum": "2026-12-15",
+  "entfernung_km": 76.6,
+  "erfasst_am": "2026-12-17T04:05:20",
+  "firma": "Elektrotechnik Hilker Verwaltungs-GmbH",
+  "gericht": "Bad Oeynhausen",
+  "id": "8fc9c89b0e93c2ad",
+  "insolvenzgericht": "Bielefeld",
+  "link": "https://neu.insolvenzbekanntmachungen.de/ap/suche.jsf",
+  "ort": "Rahden",
+  "quelle": "Insolvenzbekanntmachung",
+  "regionen": [
+   "hannover"
+  ],
+  "register": "HRB 10583",
+  "text": "Aktenzeichen 43 IN 889/23, Insolvenzgericht Bielefeld",
+  "titel": "Insolvenzbekanntmachung",
+  "typ": "insolvenz_entscheidung"
+ },
+ {
   "aktenzeichen": "910 IN 504/26 - 6 -",
   "branchen": [
    "SHK"

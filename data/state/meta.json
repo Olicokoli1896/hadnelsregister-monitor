@@ -307,7 +307,8 @@
    "Idar-Oberstein",
    "Simmern",
    "Rheinböllen",
-   "Simmern/Hunsrück"
+   "Simmern/Hunsrück",
+   "Stromberg"
   ],
   "Bad Oeynhausen": [
    "Herford",
@@ -537,7 +538,8 @@
    "Malchen",
    "Schaafheim",
    "Riedstadt",
-   "Dieburg"
+   "Dieburg",
+   "Bürstadt"
   ],
   "Deggendorf": [
    "Geiersthal",
@@ -642,7 +644,8 @@
    "Wanfried",
    "Hessisch Lichtenau",
    "Witzenhausen",
-   "Großalmerode-Laudenbach"
+   "Großalmerode-Laudenbach",
+   "Weißenborn"
   ],
   "Essen": [
    "Essen",
@@ -802,7 +805,8 @@
    "Schluchsee",
    "Lahr",
    "Herbolzheim",
-   "Bötzingen"
+   "Bötzingen",
+   "Schönwald im Schwarzwald"
   ],
   "Friedberg": [
    "Friedberg (Hessen)",
@@ -925,7 +929,8 @@
    "Schwerte",
    "Herdecke",
    "Schwelm",
-   "Gevelsberg"
+   "Gevelsberg",
+   "Ennepetal"
   ],
   "Hamburg": [
    "Hamburg"
@@ -951,7 +956,9 @@
    "Bad Orb",
    "Biebergemünd",
    "Hammersbach",
-   "Erlensee"
+   "Erlensee",
+   "Bad Soden-Salmünster",
+   "Steinau an der Straße"
   ],
   "Hannover": [
    "Hessisch Oldendorf",
@@ -1031,7 +1038,8 @@
    "Kösching",
    "Singenbach",
    "Waidhofen",
-   "Ernsgaden"
+   "Ernsgaden",
+   "Baar-Ebenhausen"
   ],
   "Iserlohn": [
    "Herscheid",
@@ -1110,7 +1118,8 @@
    "Hörselberg-Hainich",
    "Uhlstädt-Kirchhasel",
    "Korbußen",
-   "Geroda"
+   "Geroda",
+   "Geratal"
   ],
   "Kaiserslautern": [
    "Kaiserslautern",
@@ -1159,7 +1168,8 @@
    "Durach",
    "Rückholz",
    "Kaufbeuren-Neugablonz",
-   "Alpe Eck, Gemeinde Ofterschwang"
+   "Alpe Eck, Gemeinde Ofterschwang",
+   "Immenstadt"
   ],
   "Kiel": [
    "Bad Bramstedt",
@@ -1185,7 +1195,9 @@
    "Preetz",
    "Achterwehr",
    "Mühbrook",
-   "Gettorf"
+   "Gettorf",
+   "Kaltenkirchen",
+   "Klein Rönnau"
   ],
   "Kleve": [
    "Bedburg-Hau",
@@ -1241,7 +1253,8 @@
    "Polch",
    "Boppard",
    "Ulmen",
-   "Laudert"
+   "Laudert",
+   "Karbach"
   ],
   "Korbach": [
    "Bad Arolsen",
@@ -1298,7 +1311,9 @@
    "Rülzheim",
    "Lingenfeld",
    "Bad Bergzabern",
-   "Neuburg am Rhein"
+   "Neuburg am Rhein",
+   "Bornheim",
+   "Edenkoben"
   ],
   "Landshut": [
    "Mengkofen",
@@ -1337,7 +1352,8 @@
    "Grimma",
    "Rackwitz",
    "Borna",
-   "Trebsen"
+   "Trebsen",
+   "Wurzen"
   ],
   "Lemgo": [
    "Detmold",
@@ -1386,7 +1402,8 @@
    "Neustadt an der Weinstrasse",
    "Römerberg",
    "Bobenheim-Roxheim",
-   "67269 Grünstadt"
+   "67269 Grünstadt",
+   "Limburgerhof"
   ],
   "Lübeck": [
    "Lübeck",
@@ -1452,7 +1469,8 @@
    "Lüchow",
    "Adendorf",
    "Soltau",
-   "Wriedel"
+   "Wriedel",
+   "Brackel"
   ],
   "Mainz": [
    "Mainz",
@@ -1469,7 +1487,9 @@
    "Alzey",
    "Sprendlingen",
    "Wackernheim",
-   "Undenheim"
+   "Undenheim",
+   "Mölsheim",
+   "Nieder-Olm"
   ],
   "Mannheim": [
    "Mannheim",
@@ -1526,7 +1546,13 @@
    "Sasbachwalden",
    "Ötisheim",
    "Angelbachtal",
-   "Oberderdingen"
+   "Oberderdingen",
+   "Gaggenau",
+   "Nußloch",
+   "Leimen",
+   "Keltern",
+   "Sasbach",
+   "Malsch"
   ],
   "Marburg": [
    "Marburg/Lahn",
@@ -1923,7 +1949,8 @@
    "Ellerbek",
    "Tornesch/Ahrenlohe",
    "Glückstadt",
-   "Kellinghusen"
+   "Kellinghusen",
+   "Brunsbüttel"
   ],
   "Potsdam": [
    "Potsdam",
@@ -1957,7 +1984,8 @@
    "Beelitz",
    "Friesack",
    "Märkisch Luch",
-   "Werder (Havel)"
+   "Werder (Havel)",
+   "Premnitz"
   ],
   "Recklinghausen": [
    "Herten",
@@ -1977,7 +2005,9 @@
    "Donaustauf",
    "Neutraubling",
    "Wörth a.d. Donau",
-   "Wörth a. d. Donau"
+   "Wörth a. d. Donau",
+   "Walderbach",
+   "Schierling"
   ],
   "Rostock": [
    "Großen Luckow",
@@ -1996,7 +2026,8 @@
    "Schwaan",
    "Neubukow",
    "Kröpelin",
-   "Sanitz"
+   "Sanitz",
+   "Roggentin"
   ],
   "Rudolstadt": [
    "Rudolstadt",
@@ -2048,7 +2079,8 @@
    "Bad Kissingen",
    "Hammelburg",
    "Herbstadt",
-   "Bad Brückenau"
+   "Bad Brückenau",
+   "Bad Neustadt a.d.Saale"
   ],
   "Schwerin": [
    "Cambs",
@@ -2059,7 +2091,8 @@
    "Gadebusch",
    "Plate",
    "Wittenförden",
-   "Wittendörp"
+   "Wittendörp",
+   "Neustadt-Glewe"
   ],
   "Siegburg": [
    "Hennef",
@@ -2304,7 +2337,9 @@
    "Freudental",
    "Kolbingen",
    "Gosheim",
-   "Dettenhausen"
+   "Dettenhausen",
+   "Kirchentellinsfurt",
+   "Schömberg"
   ],
   "Tostedt": [
    "Neu Wulmstorf",
@@ -2328,7 +2363,8 @@
    "Beverstedt-Wellen",
    "Beverstedt",
    "Ahlerstedt",
-   "Otterndorf"
+   "Otterndorf",
+   "Buchholz"
   ],
   "Traunstein": [
    "Traunstein",
@@ -2363,7 +2399,8 @@
    "Mühldorf a.Inn",
    "Kiefersfelden",
    "Oberaudorf",
-   "Anger"
+   "Anger",
+   "Reit im Winkl"
   ],
   "Ulm": [
    "Eislingen",
@@ -2482,7 +2519,8 @@
    "Dillenburg",
    "Siegbach-Tringenstein",
    "Herborn",
-   "Dietzhölztal"
+   "Dietzhölztal",
+   "Driedorf-Heisterberger Weiher"
   ],
   "Wiesbaden": [
    "Taunusstein",
@@ -2524,7 +2562,9 @@
    "Hinzert-Pölert",
    "Bernkastel-Kues",
    "Mehring",
-   "Wiesbaum"
+   "Wiesbaum",
+   "Saarburg",
+   "Wittlich"
   ],
   "Wuppertal": [
    "Wuppertal",
@@ -2620,7 +2660,8 @@
    "6888038fc2039d39",
    "7e8472ba52d2d860",
    "93cfa77f49bf45ac",
-   "8491c87107b0ba59"
+   "8491c87107b0ba59",
+   "8fc9c89b0e93c2ad"
   ],
   "wolfsburg": [
    "6dd8a0e1bb1b69a3",

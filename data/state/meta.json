@@ -163,7 +163,8 @@
    "Alsdorf",
    "Eschweiler",
    "Wassenberg",
-   "Heinsberg"
+   "Heinsberg",
+   "Baesweiler"
   ],
   "Amberg": [
    "Hohenburg",
@@ -298,7 +299,8 @@
    "Friedrichsdorf",
    "Bad Homburg v. d. Höhe",
    "Oberursel (Taunus)",
-   "Bad Homburg v.d.Höhe"
+   "Bad Homburg v.d.Höhe",
+   "Neu-Anspach"
   ],
   "Bad Kreuznach": [
    "Bad Kreuznach",
@@ -404,7 +406,8 @@
    "Gevensleben",
    "Brome",
    "Seesen",
-   "Bad Gandersheim"
+   "Bad Gandersheim",
+   "Salzgitter-Ringelheim"
   ],
   "Bremen": [
    "Bremerhaven",
@@ -448,7 +451,10 @@
    "Kurort Oberwiesenthal",
    "Meerane",
    "Schöneck/Vogtl.",
-   "Callenberg"
+   "Callenberg",
+   "Crottendorf",
+   "Annaberg-Buchholz",
+   "Ellefeld"
   ],
   "Coburg": [
    "Bad Staffelstein",
@@ -498,7 +504,8 @@
    "Schulzendorf",
    "Vetschau/Spreewald",
    "Guhrow",
-   "Wildau"
+   "Wildau",
+   "Heidesee"
   ],
   "Darmstadt": [
    "Mörfelden-Walldorf",
@@ -605,7 +612,9 @@
    "Haselbachtal OT Gersdorf",
    "Doberschau Gaußig",
    "Glashütte",
-   "Niesky"
+   "Niesky",
+   "Radebeul",
+   "Radeberg"
   ],
   "Duisburg": [
    "Duisburg",
@@ -682,7 +691,8 @@
    "Wyk auf Föhr",
    "Dagebüll",
    "Leck",
-   "Sörup"
+   "Sörup",
+   "Selk"
   ],
   "Frankfurt (Oder)": [
    "Fürstenwalde/Spree",
@@ -737,7 +747,8 @@
    "Frankfurt",
    "Schlüchtern",
    "Hochheim am Main",
-   "Eschborn und Bonn"
+   "Eschborn und Bonn",
+   "Frankfurt am main"
   ],
   "Freiburg": [
    "Rheinau",
@@ -806,7 +817,9 @@
    "Lahr",
    "Herbolzheim",
    "Bötzingen",
-   "Schönwald im Schwarzwald"
+   "Schönwald im Schwarzwald",
+   "Bad Dürrheim",
+   "Eigeltingen"
   ],
   "Friedberg": [
    "Friedberg (Hessen)",
@@ -1008,7 +1021,8 @@
    "Ummern",
    "Lengede",
    "Sibbesse",
-   "Gronau/Leine"
+   "Gronau/Leine",
+   "Holle"
   ],
   "Hof": [
    "Oberkotzau",
@@ -1197,7 +1211,8 @@
    "Mühbrook",
    "Gettorf",
    "Kaltenkirchen",
-   "Klein Rönnau"
+   "Klein Rönnau",
+   "Nettelsee"
   ],
   "Kleve": [
    "Bedburg-Hau",
@@ -1443,7 +1458,8 @@
    "Elmenhorst",
    "Lasbek",
    "Oldenburg in Holstein",
-   "Ahrensbök"
+   "Ahrensbök",
+   "Scharbeutz"
   ],
   "Lüneburg": [
    "Garstedt",
@@ -1552,7 +1568,9 @@
    "Leimen",
    "Keltern",
    "Sasbach",
-   "Malsch"
+   "Malsch",
+   "Obrigheim",
+   "Meckesheim"
   ],
   "Marburg": [
    "Marburg/Lahn",
@@ -1608,7 +1626,9 @@
    "Hattert",
    "Neuwied",
    "Wirges",
-   "Scheidt"
+   "Scheidt",
+   "Höhr-Grenzhausen",
+   "Freilingen"
   ],
   "Mönchengladbach": [
    "Viersen",
@@ -1861,7 +1881,8 @@
    "Westerstede",
    "Damme",
    "Höltinghausen",
-   "Garrel"
+   "Garrel",
+   "Wangerland"
   ],
   "Osnabrück": [
    "Melle",
@@ -1950,7 +1971,8 @@
    "Tornesch/Ahrenlohe",
    "Glückstadt",
    "Kellinghusen",
-   "Brunsbüttel"
+   "Brunsbüttel",
+   "Münsterdorf"
   ],
   "Potsdam": [
    "Potsdam",
@@ -2007,7 +2029,8 @@
    "Wörth a.d. Donau",
    "Wörth a. d. Donau",
    "Walderbach",
-   "Schierling"
+   "Schierling",
+   "Wörth a.d.Donau"
   ],
   "Rostock": [
    "Großen Luckow",
@@ -2123,7 +2146,8 @@
    "Neunkirchen",
    "Drolshagen",
    "Bad Berleburg",
-   "Wilnsdorf"
+   "Wilnsdorf",
+   "Olpe"
   ],
   "Stadthagen": [
    "Niedernwöhren",
@@ -2132,7 +2156,8 @@
    "Wiedenbrügge",
    "Stadthagen",
    "Bückeburg",
-   "Pohle"
+   "Pohle",
+   "Rinteln OT Schaumburg"
   ],
   "Steinfurt": [
    "Ibbenbüren",
@@ -2143,7 +2168,9 @@
    "Emsdetten",
    "Lotte",
    "Altenberge",
-   "Greven"
+   "Greven",
+   "Lengerich",
+   "Saerbeck"
   ],
   "Stendal": [
    "Lutherstadt Eisleben",
@@ -2184,7 +2211,9 @@
    "Naumburg (Saale)",
    "Osternienburger Land",
    "Petersberg",
-   "Kabelsketal"
+   "Kabelsketal",
+   "Seegebiet Mansfelder Land",
+   "Eisleben"
   ],
   "Stralsund": [
    "Saal",
@@ -2364,7 +2393,8 @@
    "Beverstedt",
    "Ahlerstedt",
    "Otterndorf",
-   "Buchholz"
+   "Buchholz",
+   "Bendestorf"
   ],
   "Traunstein": [
    "Traunstein",
@@ -2492,7 +2522,8 @@
    "Lilienthal",
    "Asendorf",
    "Barnstorf",
-   "Achim"
+   "Achim",
+   "Worpswede"
   ],
   "Weiden i. d. OPf.": [
    "Oberbibrach",
@@ -2591,7 +2622,8 @@
    "Triefenstein",
    "Wiesenbronn",
    "Margetshöchheim",
-   "Unterpleichfeld"
+   "Unterpleichfeld",
+   "Volkach"
   ],
   "Zweibrücken": [
    "Pirmasens",

@@ -164,7 +164,8 @@
    "Eschweiler",
    "Wassenberg",
    "Heinsberg",
-   "Baesweiler"
+   "Baesweiler",
+   "Selfkant"
   ],
   "Amberg": [
    "Hohenburg",
@@ -228,7 +229,9 @@
    "Erlenbach a.Main",
    "Erlenbach am Main",
    "Bürgstadt/Main",
-   "Hösbach"
+   "Hösbach",
+   "Stockstadt",
+   "Klingenberg"
   ],
   "Augsburg": [
    "Höchstädt a. d. Donau",
@@ -365,7 +368,8 @@
    "Gefrees-Böseneck",
    "Weidenberg OT Untersteinach",
    "Gesees",
-   "Wirsberg"
+   "Wirsberg",
+   "Stadtsteinach"
   ],
   "Berlin (Charlottenburg)": [
    "Berlin",
@@ -489,7 +493,8 @@
    "Gronau",
    "Rhede",
    "Gescher",
-   "Stadtlohn"
+   "Stadtlohn",
+   "Vreden"
   ],
   "Cottbus": [
    "Schönefeld",
@@ -505,7 +510,8 @@
    "Vetschau/Spreewald",
    "Guhrow",
    "Wildau",
-   "Heidesee"
+   "Heidesee",
+   "Lauchhammer"
   ],
   "Darmstadt": [
    "Mörfelden-Walldorf",
@@ -546,7 +552,9 @@
    "Schaafheim",
    "Riedstadt",
    "Dieburg",
-   "Bürstadt"
+   "Bürstadt",
+   "Babenhausen",
+   "Griesheim"
   ],
   "Deggendorf": [
    "Geiersthal",
@@ -654,7 +662,8 @@
    "Hessisch Lichtenau",
    "Witzenhausen",
    "Großalmerode-Laudenbach",
-   "Weißenborn"
+   "Weißenborn",
+   "Ringgau"
   ],
   "Essen": [
    "Essen",
@@ -748,7 +757,8 @@
    "Schlüchtern",
    "Hochheim am Main",
    "Eschborn und Bonn",
-   "Frankfurt am main"
+   "Frankfurt am main",
+   "Kassel"
   ],
   "Freiburg": [
    "Rheinau",
@@ -935,7 +945,8 @@
    "Verl",
    "Harsewinkel",
    "Borgholzhausen",
-   "Rietberg"
+   "Rietberg",
+   "Herzebrock-Clarholz"
   ],
   "Hagen": [
    "Hagen",
@@ -1133,7 +1144,8 @@
    "Uhlstädt-Kirchhasel",
    "Korbußen",
    "Geroda",
-   "Geratal"
+   "Geratal",
+   "Bad Köstritz"
   ],
   "Kaiserslautern": [
    "Kaiserslautern",
@@ -1159,7 +1171,8 @@
    "Immenhausen",
    "Bad Karlshafen",
    "Wolfhagen",
-   "Bad Emstal"
+   "Bad Emstal",
+   "Breuna"
   ],
   "Kempten (Allgäu)": [
    "Biessenhofen",
@@ -1212,7 +1225,8 @@
    "Gettorf",
    "Kaltenkirchen",
    "Klein Rönnau",
-   "Nettelsee"
+   "Nettelsee",
+   "Sehestedt"
   ],
   "Kleve": [
    "Bedburg-Hau",
@@ -1269,7 +1283,8 @@
    "Boppard",
    "Ulmen",
    "Laudert",
-   "Karbach"
+   "Karbach",
+   "Emmelshausen"
   ],
   "Korbach": [
    "Bad Arolsen",
@@ -1282,7 +1297,8 @@
    "Grefrath",
    "Nettetal",
    "Willich",
-   "Kempen"
+   "Kempen",
+   "Wilich"
   ],
   "Köln": [
    "Köln",
@@ -1308,7 +1324,8 @@
    "Gummersbach",
    "Rösrath",
    "Elsdorf",
-   "Wermelskirchen"
+   "Wermelskirchen",
+   "Hückeswagen"
   ],
   "Königstein": [
    "Kronberg im Taunus",
@@ -1317,7 +1334,8 @@
    "Schwalbach am Taunus",
    "Schmitten im Taunus",
    "Königstein im Taunus",
-   "Kelkheim (Taunus)"
+   "Kelkheim (Taunus)",
+   "Weilrod"
   ],
   "Landau": [
    "Landau in der Pfalz",
@@ -1350,7 +1368,8 @@
    "Arnstorf",
    "Weng, OT Hörmannsdorf",
    "Dingolfing",
-   "Hohenthann"
+   "Hohenthann",
+   "Moosthenning"
   ],
   "Leipzig": [
    "Leipzig",
@@ -1602,7 +1621,8 @@
    "Weißenhorn",
    "Krumbach (Schwaben)",
    "Krumbach",
-   "Thannhausen"
+   "Thannhausen",
+   "Gundremmingen"
   ],
   "Montabaur": [
    "Neustadt (Wied)",
@@ -1929,7 +1949,9 @@
    "Sögel",
    "Meppen/Ems",
    "Rhede (Ems)",
-   "Lengerich"
+   "Lengerich",
+   "Lünne",
+   "Bad Essen-Rabber"
   ],
   "Paderborn": [
    "Lippstadt",
@@ -1974,7 +1996,8 @@
    "Glückstadt",
    "Kellinghusen",
    "Brunsbüttel",
-   "Münsterdorf"
+   "Münsterdorf",
+   "Meldorf"
   ],
   "Potsdam": [
    "Potsdam",
@@ -2009,7 +2032,8 @@
    "Friesack",
    "Märkisch Luch",
    "Werder (Havel)",
-   "Premnitz"
+   "Premnitz",
+   "Baruth/Mark"
   ],
   "Recklinghausen": [
    "Herten",
@@ -2215,7 +2239,9 @@
    "Petersberg",
    "Kabelsketal",
    "Seegebiet Mansfelder Land",
-   "Eisleben"
+   "Eisleben",
+   "Hettstedt",
+   "Osterweddingen"
   ],
   "Stralsund": [
    "Saal",
@@ -2370,7 +2396,8 @@
    "Gosheim",
    "Dettenhausen",
    "Kirchentellinsfurt",
-   "Schömberg"
+   "Schömberg",
+   "Lichtenstein"
   ],
   "Tostedt": [
    "Neu Wulmstorf",
@@ -2490,7 +2517,8 @@
    "Blaubeuren",
    "Ertingen",
    "Meßkirch",
-   "Schwendi"
+   "Schwendi",
+   "Bad Wurzach"
   ],
   "Walsrode": [
    "Langwedel-Etelsen",
@@ -2597,7 +2625,8 @@
    "Mehring",
    "Wiesbaum",
    "Saarburg",
-   "Wittlich"
+   "Wittlich",
+   "Schweich"
   ],
   "Wuppertal": [
    "Wuppertal",
@@ -2625,7 +2654,8 @@
    "Wiesenbronn",
    "Margetshöchheim",
    "Unterpleichfeld",
-   "Volkach"
+   "Volkach",
+   "Giebelstadt"
   ],
   "Zweibrücken": [
    "Pirmasens",
@@ -2695,7 +2725,8 @@
    "7e8472ba52d2d860",
    "93cfa77f49bf45ac",
    "8491c87107b0ba59",
-   "8fc9c89b0e93c2ad"
+   "8fc9c89b0e93c2ad",
+   "0523221f1774541b"
   ],
   "wolfsburg": [
    "6dd8a0e1bb1b69a3",

@@ -1,4 +1,27 @@
 {
+ "0523221f1774541b": {
+  "aktenzeichen": "15 IN 98/22",
+  "branchen": [
+   "Elektro"
+  ],
+  "datum": "2026-12-22",
+  "entfernung_km": 72.1,
+  "erfasst_am": "2026-12-23T04:25:19",
+  "firma": "MES Elektro GmbH",
+  "gericht": "Walsrode",
+  "id": "0523221f1774541b",
+  "insolvenzgericht": "Syke",
+  "link": "https://neu.insolvenzbekanntmachungen.de/ap/suche.jsf",
+  "ort": "Martfeld",
+  "quelle": "Insolvenzbekanntmachung",
+  "regionen": [
+   "hannover"
+  ],
+  "register": "HRB 205981",
+  "text": "Aktenzeichen 15 IN 98/22, Insolvenzgericht Syke",
+  "titel": "Insolvenzbekanntmachung",
+  "typ": "insolvenz_entscheidung"
+ },
  "073c4fb5231870f4": {
   "aktenzeichen": "340 IN 299/22 (371)",
   "branchen": [

@@ -267,7 +267,8 @@
    "Lauingen",
    "Meitingen",
    "Landsberg a. Lech",
-   "Langweid a.Lech"
+   "Langweid a.Lech",
+   "Kutzenhausen"
   ],
   "Aurich": [
    "Leer",
@@ -458,7 +459,9 @@
    "Callenberg",
    "Crottendorf",
    "Annaberg-Buchholz",
-   "Ellefeld"
+   "Ellefeld",
+   "Mochau",
+   "Treuen"
   ],
   "Coburg": [
    "Bad Staffelstein",
@@ -1033,7 +1036,8 @@
    "Lengede",
    "Sibbesse",
    "Gronau/Leine",
-   "Holle"
+   "Holle",
+   "Meine"
   ],
   "Hof": [
    "Oberkotzau",
@@ -1145,7 +1149,8 @@
    "Korbußen",
    "Geroda",
    "Geratal",
-   "Bad Köstritz"
+   "Bad Köstritz",
+   "Unstruttal"
   ],
   "Kaiserslautern": [
    "Kaiserslautern",
@@ -1369,7 +1374,8 @@
    "Weng, OT Hörmannsdorf",
    "Dingolfing",
    "Hohenthann",
-   "Moosthenning"
+   "Moosthenning",
+   "Altdorf"
   ],
   "Leipzig": [
    "Leipzig",
@@ -1589,7 +1595,8 @@
    "Sasbach",
    "Malsch",
    "Obrigheim",
-   "Meckesheim"
+   "Meckesheim",
+   "Haßmersheim"
   ],
   "Marburg": [
    "Marburg/Lahn",
@@ -1770,7 +1777,8 @@
    "Ahlen",
    "Warendorf",
    "Telgte",
-   "Ennigerloh-Ostenfelde"
+   "Ennigerloh-Ostenfelde",
+   "Wadersloh"
   ],
   "Neubrandenburg": [
    "Neubrandenburg",
@@ -1782,7 +1790,8 @@
    "Friedland",
    "Grabowhöfe",
    "Tützpatz",
-   "Röckwitz"
+   "Röckwitz",
+   "Neustrelitz"
   ],
   "Neuruppin": [
    "Hennigsdorf",
@@ -1846,7 +1855,8 @@
    "Rednitzhembach",
    "Leinburg",
    "Thalmässing",
-   "Parsberg"
+   "Parsberg",
+   "Schwarzenbruck"
   ],
   "Offenbach am Main": [
    "Dietzenbach",
@@ -1951,7 +1961,8 @@
    "Rhede (Ems)",
    "Lengerich",
    "Lünne",
-   "Bad Essen-Rabber"
+   "Bad Essen-Rabber",
+   "Lehe"
   ],
   "Paderborn": [
    "Lippstadt",
@@ -1997,7 +2008,8 @@
    "Kellinghusen",
    "Brunsbüttel",
    "Münsterdorf",
-   "Meldorf"
+   "Meldorf",
+   "Dägeling"
   ],
   "Potsdam": [
    "Potsdam",
@@ -2241,7 +2253,8 @@
    "Seegebiet Mansfelder Land",
    "Eisleben",
    "Hettstedt",
-   "Osterweddingen"
+   "Osterweddingen",
+   "Thale"
   ],
   "Stralsund": [
    "Saal",
@@ -2518,7 +2531,10 @@
    "Ertingen",
    "Meßkirch",
    "Schwendi",
-   "Bad Wurzach"
+   "Bad Wurzach",
+   "Isny im Allgäu",
+   "Langenburg",
+   "Schwäbisch Gmünd"
   ],
   "Walsrode": [
    "Langwedel-Etelsen",
@@ -2626,7 +2642,8 @@
    "Wiesbaum",
    "Saarburg",
    "Wittlich",
-   "Schweich"
+   "Schweich",
+   "Minden"
   ],
   "Wuppertal": [
    "Wuppertal",
@@ -2655,7 +2672,8 @@
    "Margetshöchheim",
    "Unterpleichfeld",
    "Volkach",
-   "Giebelstadt"
+   "Giebelstadt",
+   "Güntersleben"
   ],
   "Zweibrücken": [
    "Pirmasens",
@@ -3132,7 +3150,11 @@
   "Jena|Haustechnik*|HRB|16|",
   "Jena|Gebäudetechnik*|||",
   "Jena|Klima*|||",
-  "Jena|Photovoltaik*|||"
+  "Jena|Photovoltaik*|||",
+  "Jena|Elektro*|HRB|8|Unstruttal",
+  "Jena|Sanitär*|HRB|8|Unstruttal",
+  "Jena|Heizung*|HRB|8|Unstruttal",
+  "Jena|Haustechnik*|HRB|8|Unstruttal"
  ],
  "suche_position": 26
 }

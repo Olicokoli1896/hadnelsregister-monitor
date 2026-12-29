@@ -357,7 +357,8 @@
    "Oberhaid",
    "Staffelbach",
    "Pretzfeld",
-   "Lauter"
+   "Lauter",
+   "Neunkirchen am Brand"
   ],
   "Bayreuth": [
    "Kulmbach",
@@ -646,7 +647,8 @@
    "Aldenhoven",
    "Linnich",
    "Jülich",
-   "Niederzier"
+   "Niederzier",
+   "Schleiden"
   ],
   "Düsseldorf": [
    "Düsseldorf",
@@ -832,7 +834,8 @@
    "Bötzingen",
    "Schönwald im Schwarzwald",
    "Bad Dürrheim",
-   "Eigeltingen"
+   "Eigeltingen",
+   "Grafenhausen"
   ],
   "Friedberg": [
    "Friedberg (Hessen)",
@@ -1150,7 +1153,9 @@
    "Geroda",
    "Geratal",
    "Bad Köstritz",
-   "Unstruttal"
+   "Unstruttal",
+   "Arnstadt",
+   "Schleusingen"
   ],
   "Kaiserslautern": [
    "Kaiserslautern",
@@ -1177,7 +1182,8 @@
    "Bad Karlshafen",
    "Wolfhagen",
    "Bad Emstal",
-   "Breuna"
+   "Breuna",
+   "Vellmar"
   ],
   "Kempten (Allgäu)": [
    "Biessenhofen",
@@ -1443,7 +1449,8 @@
    "Römerberg",
    "Bobenheim-Roxheim",
    "67269 Grünstadt",
-   "Limburgerhof"
+   "Limburgerhof",
+   "Deidesheim"
   ],
   "Lübeck": [
    "Lübeck",
@@ -1484,7 +1491,8 @@
    "Lasbek",
    "Oldenburg in Holstein",
    "Ahrensbök",
-   "Scharbeutz"
+   "Scharbeutz",
+   "Büchen"
   ],
   "Lüneburg": [
    "Garstedt",
@@ -1629,7 +1637,8 @@
    "Krumbach (Schwaben)",
    "Krumbach",
    "Thannhausen",
-   "Gundremmingen"
+   "Gundremmingen",
+   "Aletshausen"
   ],
   "Montabaur": [
    "Neustadt (Wied)",
@@ -1856,7 +1865,8 @@
    "Leinburg",
    "Thalmässing",
    "Parsberg",
-   "Schwarzenbruck"
+   "Schwarzenbruck",
+   "Berg"
   ],
   "Offenbach am Main": [
    "Dietzenbach",
@@ -2254,7 +2264,8 @@
    "Eisleben",
    "Hettstedt",
    "Osterweddingen",
-   "Thale"
+   "Thale",
+   "Quedlinburg"
   ],
   "Stralsund": [
    "Saal",
@@ -2275,7 +2286,8 @@
    "Binz",
    "Putbus",
    "Korswandt",
-   "Postlow"
+   "Postlow",
+   "Putgarten"
   ],
   "Straubing": [
    "Straubing",
@@ -2410,7 +2422,8 @@
    "Dettenhausen",
    "Kirchentellinsfurt",
    "Schömberg",
-   "Lichtenstein"
+   "Lichtenstein",
+   "Eppingen"
   ],
   "Tostedt": [
    "Neu Wulmstorf",
@@ -2569,7 +2582,8 @@
    "Asendorf",
    "Barnstorf",
    "Achim",
-   "Worpswede"
+   "Worpswede",
+   "Barver"
   ],
   "Weiden i. d. OPf.": [
    "Oberbibrach",

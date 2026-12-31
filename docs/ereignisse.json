@@ -1,5 +1,29 @@
 [
  {
+  "aktenzeichen": "15 IN 114/22",
+  "branchen": [
+   "Elektro"
+  ],
+  "datum": "2026-12-29",
+  "entfernung_km": 45.7,
+  "erfasst_am": "2026-12-31T04:24:50",
+  "firma": "Elektro-Schultze GmbH",
+  "gericht": "Walsrode",
+  "id": "825d314bc71aec0c",
+  "insolvenzgericht": "Syke",
+  "link": "https://neu.insolvenzbekanntmachungen.de/ap/suche.jsf",
+  "ort": "Nienburg (Weser)",
+  "quelle": "Insolvenzbekanntmachung",
+  "regionen": [
+   "hannover",
+   "braunschweig"
+  ],
+  "register": "HRB 30805",
+  "text": "Aktenzeichen 15 IN 114/22, Insolvenzgericht Syke",
+  "titel": "Insolvenzbekanntmachung",
+  "typ": "insolvenz_entscheidung"
+ },
+ {
   "aktenzeichen": "15 IN 98/22",
   "branchen": [
    "Elektro"

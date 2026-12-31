@@ -177,7 +177,8 @@
    "Oberviechtach",
    "Neunburg vorm Wald",
    "Sulzbach-Rosenberg",
-   "Neunburg"
+   "Neunburg",
+   "Burglengenfeld"
   ],
   "Ansbach": [
    "Rothenburg o. d. Tauber",
@@ -268,7 +269,8 @@
    "Meitingen",
    "Landsberg a. Lech",
    "Langweid a.Lech",
-   "Kutzenhausen"
+   "Kutzenhausen",
+   "Landsberg am Lech"
   ],
   "Aurich": [
    "Leer",
@@ -371,7 +373,8 @@
    "Weidenberg OT Untersteinach",
    "Gesees",
    "Wirsberg",
-   "Stadtsteinach"
+   "Stadtsteinach",
+   "Trebgast"
   ],
   "Berlin (Charlottenburg)": [
    "Berlin",
@@ -626,7 +629,9 @@
    "Glashütte",
    "Niesky",
    "Radebeul",
-   "Radeberg"
+   "Radeberg",
+   "Kreischa",
+   "Neukirch"
   ],
   "Duisburg": [
    "Duisburg",
@@ -648,7 +653,8 @@
    "Linnich",
    "Jülich",
    "Niederzier",
-   "Schleiden"
+   "Schleiden",
+   "Kall"
   ],
   "Düsseldorf": [
    "Düsseldorf",
@@ -907,7 +913,8 @@
    "Neustadt a.d.Aisch",
    "Stein",
    "Cadolzburg",
-   "Langenzenn"
+   "Langenzenn",
+   "Eckental/Brand"
   ],
   "Gelsenkirchen": [
    "Bottrop",
@@ -988,7 +995,9 @@
    "Hammersbach",
    "Erlensee",
    "Bad Soden-Salmünster",
-   "Steinau an der Straße"
+   "Steinau an der Straße",
+   "Birstein-Obersotzbach",
+   "Birstein-Untersotzbach"
   ],
   "Hannover": [
    "Hessisch Oldendorf",
@@ -1040,7 +1049,8 @@
    "Sibbesse",
    "Gronau/Leine",
    "Holle",
-   "Meine"
+   "Meine",
+   "Freden (Leine)"
   ],
   "Hof": [
    "Oberkotzau",
@@ -1071,7 +1081,8 @@
    "Singenbach",
    "Waidhofen",
    "Ernsgaden",
-   "Baar-Ebenhausen"
+   "Baar-Ebenhausen",
+   "Wolnzach"
   ],
   "Iserlohn": [
    "Herscheid",
@@ -1170,7 +1181,8 @@
    "Kusel",
    "Winnweiler",
    "Fischbach",
-   "Rockenhausen"
+   "Rockenhausen",
+   "Eisenberg"
   ],
   "Kassel": [
    "Kassel",
@@ -1237,7 +1249,8 @@
    "Kaltenkirchen",
    "Klein Rönnau",
    "Nettelsee",
-   "Sehestedt"
+   "Sehestedt",
+   "Wattenbek"
   ],
   "Kleve": [
    "Bedburg-Hau",
@@ -1357,7 +1370,8 @@
    "Bad Bergzabern",
    "Neuburg am Rhein",
    "Bornheim",
-   "Edenkoben"
+   "Edenkoben",
+   "Wörth am Rhein"
   ],
   "Landshut": [
    "Mengkofen",
@@ -1399,7 +1413,8 @@
    "Rackwitz",
    "Borna",
    "Trebsen",
-   "Wurzen"
+   "Wurzen",
+   "Bad Lausick OT Buchheim"
   ],
   "Lemgo": [
    "Detmold",
@@ -1450,7 +1465,8 @@
    "Bobenheim-Roxheim",
    "67269 Grünstadt",
    "Limburgerhof",
-   "Deidesheim"
+   "Deidesheim",
+   "Dirmstein"
   ],
   "Lübeck": [
    "Lübeck",
@@ -1519,7 +1535,8 @@
    "Adendorf",
    "Soltau",
    "Wriedel",
-   "Brackel"
+   "Brackel",
+   "Munster (Oertze)"
   ],
   "Mainz": [
    "Mainz",
@@ -1538,7 +1555,8 @@
    "Wackernheim",
    "Undenheim",
    "Mölsheim",
-   "Nieder-Olm"
+   "Nieder-Olm",
+   "Gau-Algesheim"
   ],
   "Mannheim": [
    "Mannheim",
@@ -1604,7 +1622,8 @@
    "Malsch",
    "Obrigheim",
    "Meckesheim",
-   "Haßmersheim"
+   "Haßmersheim",
+   "Tauberbischofsheim"
   ],
   "Marburg": [
    "Marburg/Lahn",
@@ -1622,7 +1641,8 @@
    "Burgwald-Bottendorf",
    "Burgwald",
    "Neustadt (Hessen)",
-   "Kirchhain"
+   "Kirchhain",
+   "Frankenberg (Eder)"
   ],
   "Memmingen": [
    "Memmingen",
@@ -1638,7 +1658,8 @@
    "Krumbach",
    "Thannhausen",
    "Gundremmingen",
-   "Aletshausen"
+   "Aletshausen",
+   "Elchingen"
   ],
   "Montabaur": [
    "Neustadt (Wied)",
@@ -1664,7 +1685,9 @@
    "Wirges",
    "Scheidt",
    "Höhr-Grenzhausen",
-   "Freilingen"
+   "Freilingen",
+   "Alpenrod",
+   "Neunkirchen"
   ],
   "Mönchengladbach": [
    "Viersen",
@@ -1787,7 +1810,8 @@
    "Warendorf",
    "Telgte",
    "Ennigerloh-Ostenfelde",
-   "Wadersloh"
+   "Wadersloh",
+   "Ennigerloh"
   ],
   "Neubrandenburg": [
    "Neubrandenburg",
@@ -1866,7 +1890,8 @@
    "Thalmässing",
    "Parsberg",
    "Schwarzenbruck",
-   "Berg"
+   "Berg",
+   "Feucht"
   ],
   "Offenbach am Main": [
    "Dietzenbach",
@@ -1924,7 +1949,8 @@
    "Damme",
    "Höltinghausen",
    "Garrel",
-   "Wangerland"
+   "Wangerland",
+   "Löningen"
   ],
   "Osnabrück": [
    "Melle",
@@ -1989,7 +2015,8 @@
    "Delbrück",
    "Bad Lippspringe",
    "Höxter",
-   "Brakel"
+   "Brakel",
+   "Bad Driburg"
   ],
   "Passau": [
    "Passau",
@@ -2078,7 +2105,9 @@
    "Wörth a. d. Donau",
    "Walderbach",
    "Schierling",
-   "Wörth a.d.Donau"
+   "Wörth a.d.Donau",
+   "Aiglsbach",
+   "Arrach"
   ],
   "Rostock": [
    "Großen Luckow",
@@ -2163,7 +2192,9 @@
    "Plate",
    "Wittenförden",
    "Wittendörp",
-   "Neustadt-Glewe"
+   "Neustadt-Glewe",
+   "Rehna",
+   "Parchim"
   ],
   "Siegburg": [
    "Hennef",
@@ -2218,7 +2249,8 @@
    "Altenberge",
    "Greven",
    "Lengerich",
-   "Saerbeck"
+   "Saerbeck",
+   "Ochtrup"
   ],
   "Stendal": [
    "Lutherstadt Eisleben",
@@ -2423,7 +2455,9 @@
    "Kirchentellinsfurt",
    "Schömberg",
    "Lichtenstein",
-   "Eppingen"
+   "Eppingen",
+   "Beuren",
+   "Bad Urach"
   ],
   "Tostedt": [
    "Neu Wulmstorf",
@@ -2711,7 +2745,8 @@
    "7e8472ba52d2d860",
    "93cfa77f49bf45ac",
    "8491c87107b0ba59",
-   "e53a575c32030467"
+   "e53a575c32030467",
+   "825d314bc71aec0c"
   ],
   "goettingen": [
    "0bf76773aebb8f5f",
@@ -2758,7 +2793,8 @@
    "93cfa77f49bf45ac",
    "8491c87107b0ba59",
    "8fc9c89b0e93c2ad",
-   "0523221f1774541b"
+   "0523221f1774541b",
+   "825d314bc71aec0c"
   ],
   "wolfsburg": [
    "6dd8a0e1bb1b69a3",
@@ -3170,5 +3206,5 @@
   "Jena|Heizung*|HRB|8|Unstruttal",
   "Jena|Haustechnik*|HRB|8|Unstruttal"
  ],
- "suche_position": 26
+ "suche_position": 27
 }
